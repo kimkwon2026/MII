@@ -1,12 +1,27 @@
 {
-  "updated_at": "2026-12-08T13:29:35.364494+00:00",
-  "total_articles": 189,
+  "updated_at": "2026-12-08T19:10:13.730085+00:00",
+  "total_articles": 188,
   "content_stats": {
-    "success": 178,
+    "success": 177,
     "url_decode_failed": 0,
-    "other_failed": 10
+    "other_failed": 11
   },
   "articles": [
+    {
+      "id": "d7634950629485e4",
+      "category": "insurer",
+      "title": "현대해상, '빌드업 육아클럽' 연말행사 개최…사흘간 2500여명 방문 - 비즈월드",
+      "summary": "현대해상, '빌드업 육아클럽' 연말행사 개최…사흘간 2500여명 방문 비즈월드",
+      "content": "4~6일 판교 현대어린이책미술관서 체험·양육자 대화 마련\n[비즈월드] 현대해상은 지난 4~6일 현대백화점 판교점 현대어린이책미술관(MOKA)에서 '빌드업 육아클럽' 연말행사인 '온 동네가 초대합니다'를 열었다고 9일 밝혔다.\n아이와 부모가 함께 체험하고 양육자들이 육아 경험을 나누도록 마련한 행사다. 사흘 동안 2500여명이 방문했다고 한다.\n행사장에는 책방과 사진관, 우체국, 사탕가게 등으로 꾸민 '산타동네'를 마련했다. 어린이들은 산타가 낭독하는 그림책을 듣고 자신의 이름과 모습을 담은 그림을 선물로 받았다.\n어린이가 직접 참여하는 키즈마켓 '다정마당'과 육아용품 물물교환 프로그램도 운영했다.\n양육자들이 모인 '다정한 육아톡'에서는 각자의 육아 방식과 일상 속 고민을 나눴다. 서로의 경험을 듣고 응원을 건네는 대화 시간으로 구성했다.\n현대해상 측은 아이와 부모가 함께할 수 있는 프로그램을 이어가는 동시에 양육자 간 소통을 돕는 커뮤니티 활동도 확대한다는 계획이다.\n빌드업 육아클럽은 건강한 육아문화를 돕기 위해 현대해상이 만든 브랜드 콘텐츠다. 지난해 '이토록 찬란한 육아'를 출간한 데 이어 올해는 '이토록 다정한 육아'를 선보였다.\n올해 도서에는 솔직함과 기다림, 도움, 함께 등 7가지 주제를 놓고 양육자들과 나눈 대화를 담았다.\n지난 7월에는 체험형 행사 '첫 번째 물장구'를 열었으며 이번 연말 행사로 활동을 이어갔다.\n[비즈월드=김혜민 기자 / hm113@bizwnews.com]",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZVl3UmEwZjdMdDk5QWdEV2lHZ3RjSGF0U0hxTlBuMUtYREJYbjJ4Y0Jpem5jeTF5Z29QVTdQd3VWQW4zY3V0b3BKbmNjcTQyYzBieEotOWI2WEd4X3hlNzB5M21fMzY5QkE?oc=5",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154557",
+      "publisher_url": "http://www.bizwnews.com/news/articleView.html?idxno=154557",
+      "source": "비즈월드",
+      "domain": "bizwnews.com",
+      "published_at": "2026-12-08T17:31:00+00:00",
+      "content_fetched_at": "2026-12-08T19:08:22.451047+00:00"
+    },
     {
       "id": "b13bc40a7825beed",
       "category": "insurer",
@@ -188,36 +203,6 @@
       "content_fetched_at": "2026-12-08T07:26:55.512703+00:00"
     },
     {
-      "id": "539abc7b857a9280",
-      "category": "insurer",
-      "title": "한화생명, ‘설계사 AI비서’ 오픈…24시간 상담 지원 - 글로벌이코노믹",
-      "summary": "한화생명, ‘설계사 AI비서’ 오픈…24시간 상담 지원 글로벌이코노믹",
-      "content": "한화생명이 보험설계사(FP)의 영업활동을 지원하는 인공지능(AI) 기반의 서비스를 오픈했다.\n한화생명은 ‘FP AI 비서’를 8일 선보였다.\n이 서비스는 평소 말하듯 질문하면 필요한 정보를 찾아 답하는 것으로, 고객 발굴부터 계약 체결, 사후관리까지 영업 전반을 지원한다.\n계약 체결 이후에는 보험금 청구와 계약 변경 등 사후관리 업무를 지원한다. 필요한 처리 절차를 안내하고 관련 업무 화면으로 연결해 여러 시스템을 오가며 정보를 찾아야 했던 불편을 줄였다.\n고객관리 편의성도 높였다. 고객의 계약정보와 관리 이력을 분석해 오랫동안 연락하지 않았거나 추가 관리가 필요한 고객을 찾아준다. 보험수익자 지정 현황 등 확인이 필요한 사항을 파악하고, 고객별 관리 활동도 제안한다.\n고객의 관심사와 주요 이벤트를 반영한 맞춤형 메시지도 작성한다. 생활정보부터 계약 관련 안내까지 고객별 특성에 맞는 문구를 생성하며, FP가 내용을 확인하고 수정한 뒤 발송한다.\n이민지 글로벌이코노믹 기자 mj@g-enews.com",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmlKQzkxV1BreUhKUVBLMmdQcW5DTEJrMDZiSFIxOEIwSUJUcTUtdFJkUXpMTVotdkEtdVoyNWJKeC1hbFU1aDV3Q3gtMXNVOFNJYktEdTFCYzRiMGQ3bS0zZjNnUy1sZTFTQzZ2aUtSX09zRXBVSVBMdmVqMzh2QW9hOA?oc=5",
-      "url": "https://www.g-enews.com/article/Economy/2026/12/20261208111226212a6e8311f64_1",
-      "publisher_url": "https://www.g-enews.com/article/Economy/2026/12/20261208111226212a6e8311f64_1",
-      "source": "글로벌이코노믹",
-      "domain": "g-enews.com",
-      "published_at": "2026-12-08T06:06:01+00:00",
-      "content_fetched_at": "2026-12-08T07:26:59.727656+00:00"
-    },
-    {
-      "id": "d5220722d9b2561e",
-      "category": "disease",
-      "title": "국립보건연구원, 미래 감염병·치매 연구에 내년 1천900억원 : 건강 - 재경일보",
-      "summary": "국립보건연구원, 미래 감염병·치매 연구에 내년 1천900억원 : 건강 재경일보",
-      "content": "국립보건연구원이 2027년 질병관리 연구개발에 약 1천900억원을 투입한다. 미래 감염병 대응과 백신·치료제 개발, 치매·심뇌혈관 질환 예방, 건강 취약집단 및 헬스케어 인공지능 연구 등이 주요 대상이다.\n20개 사업으로 연구개발 추진\n국립보건연구원은 8일 2027년 국가연구개발사업 설명회를 열고 내년도 연구개발 추진 방향을 공개했다. 연구원은 보건 안보를 강화하고 국민 건강 증진에 기여할 수 있도록 감염병과 만성병, 미래 정밀의료 분야를 폭넓게 다룰 계획이다.",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvTDNmelFHVXFsZ0V6a09DSHJ2T2xGQjZwLVhwUDh0TFVLaFN3dEctOUthejVoSDRjdE5HcjF5Z2xZZ1JkamFuNGdybw?oc=5",
-      "url": "https://news.jkn.co.kr/post/1151652",
-      "publisher_url": "https://news.jkn.co.kr/post/1151652",
-      "source": "재경일보",
-      "domain": "news.jkn.co.kr",
-      "published_at": "2026-12-08T05:54:47+00:00",
-      "content_fetched_at": "2026-12-08T13:28:00.819637+00:00"
-    },
-    {
       "id": "f6fd90da4ef8ad3a",
       "category": "insurer",
       "title": "한화생명, 보험설계사 업무에 AI접목...상담부터 고객관리까지 지원 - 한양경제",
@@ -276,21 +261,6 @@
       "domain": "insweek.co.kr",
       "published_at": "2026-12-08T04:52:21+00:00",
       "content_fetched_at": "2026-12-08T13:28:38.334469+00:00"
-    },
-    {
-      "id": "79b8cb2640b9528b",
-      "category": "policy",
-      "title": "금감원, 보험사 건전성 공시 강화…주가 20% 변동 시 영향도 공개 - 데일리안",
-      "summary": "금감원, 보험사 건전성 공시 강화…주가 20% 변동 시 영향도 공개 데일리안",
-      "content": "금리 변동에 따른 자산·부채 가치 변화 공시\n후순위채·신종자본증권 발행 조건 공개\n올해 결산 공시부터 개선안 적용\n앞으로 보험회사는 주가와 금리 변동이 재무건전성에 미치는 영향뿐 아니라 자본 확충을 위해 발행한 후순위채와 신종자본증권의 세부 조건까지 공개해야 한다.\n금융감독원은 생명보험협회·손해보험협회와 함께 이 같은 내용의 보험회사 위험관리 공시 개선안을 마련했다고 8일 밝혔다.\n우선 주가가 20% 상승하거나 하락했을 때 보험사의 가용자본과 요구자본, 신지급여력비율(K-ICS)이 얼마나 달라지는지 공시하도록 했다.\n금리가 1%p 오르거나 내릴 경우 자산과 부채의 가치 변화도 공개한다.\n자산과 부채의 금리 민감도 차이를 나타내는 듀레이션갭을 공시해 보험사별 금리 위험을 비교할 수 있도록 할 방침이다.\n자본증권 관련 공시도 강화한다. 보험사가 발행한 미상환 후순위채와 신종자본증권의 자본인정금액, 만기, 금리 등을 공개하도록 했다.\n자본증권의 이자비용과 만기 도래, 조기상환 등에 따른 향후 건전성 악화 가능성을 파악할 수 있도록 하기 위해서다.\n보험부채 평가에 활용하는 예상치와 실제 지급한 보험금의 차이를 사망·장해·수술·실손의료비 등 담보별로 공개한다. 사업비의 예상치와 실제 지출액 간 차이도 공시 항목에 추가한다.\n보험사 스스로 위험관리 역량을 평가하는 자체 위험 및 지급여력 평가체제(ORSA)의 운영 현황도 업무절차별로 세분화해 공개한다.\n내년 기본자본 지급여력비율 관리기준 도입에 맞춰 분기별 기본자본 지급여력비율과 최저이행기준도 공시한다.\n퇴직연금유동성비율과 증감 원인, 대형 법인보험대리점(GA) 관련 운영위험액도 공개 대상에 포함된다.\n생명·손해보험협회는 이달 중 경영공시 시행세칙 개정을 추진한다. 보험사는 올해 결산 공시부터 개선안을 적용해야 한다.\n다만 GA 운영위험액은 관련 시행세칙 개정을 거쳐 내년 상반기 공시부터 반영한다.\n금감원은 보험사의 위험관리 공시 현황을 주기적으로 점검하고 추가 개선사항을 발굴할 계획이다.",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQcXNZaG54SHFPUGFKM29vZ1N0OGsyM3VXZktubWNxWFN5MmIxRE5YUWI0Qm9lbm0wLTdFOHhBekZOd3l4dkN0aVJUdU04SWczY0R2RXZ2V2Y0bXhXOC1RMTFzTVZIUTFvOENrQm1ZLUN6UzNRQ1VEX2RMMTRUMlpubDNzNk5tVFhzQmcxdjhiX3U4QjkxZWJHRDhRa3BpTXVUR1VQQlZkcTFfeWlGOU1ZMnkyamNMeVZvWHlEaTQybVEzVnVNeDVhX3JVUjJsaERmSlQtT2sxMkZva2Y1dEFRU3piRExuQXBQMUJHd2N5czhsNHNaX19mR0RMQXpsRHRlSG5raThyRXlsY3hXc1E?oc=5",
-      "url": "https://www.dailian.co.kr/news/view/1724560/%EA%B8%88%EA%B0%90%EC%9B%90-%EB%B3%B4%ED%97%98%EC%82%AC-%EA%B1%B4%EC%A0%84%EC%84%B1-%EA%B3%B5%EC%8B%9C-%EA%B0%95%ED%99%94%EC%A3%BC-2-2026",
-      "publisher_url": "https://www.dailian.co.kr/news/view/1724560/%EA%B8%88%EA%B0%90%EC%9B%90-%EB%B3%B4%ED%97%98%EC%82%AC-%EA%B1%B4%EC%A0%84%EC%84%B1-%EA%B3%B5%EC%8B%9C-%EA%B0%95%ED%99%94%EC%A3%BC-2-2026",
-      "source": "데일리안",
-      "domain": "dailian.co.kr",
-      "published_at": "2026-12-08T04:26:00+00:00",
-      "content_fetched_at": "2026-12-08T13:28:41.665306+00:00"
     },
     {
       "id": "bfb797a696fca470",
@@ -398,34 +368,19 @@
       "content_fetched_at": "2026-12-08T07:27:32.996077+00:00"
     },
     {
-      "id": "a48785c4b21d7154",
+      "id": "64ac2ecf33ac15a0",
       "category": "insurer",
-      "title": "한화생명, 보험설계사 위한 ‘FP AI 비서’ 오픈 - 보험신보",
-      "summary": "한화생명, 보험설계사 위한 ‘FP AI 비서’ 오픈 보험신보",
-      "content": "[보험신보 오윤환 기자] 한화생명은 보험설계사(FP)의 영업활동을 지원하는 AI기반 업무지원 서비스 ‘FP AI 비서’를 오픈했다고 8일 밝혔다.\nFP AI비서는 FP가 평소 말하듯 질문하면 필요한 정보를 찾아 답하는 영업지원 서비스다. 고객 발굴부터 계약체결, 사후관리까지 영업 전반을 지원한다. 고객이 상담 현장에서 궁금증을 해소하고 가입 이후에도 필요한 안내를 제때 받을 수 있도록 했다.\n핵심은 고객의 보험계약과 약관을 바탕으로 질문에 답한다는 점이다. AI가 보장 여부와 예상 지급금액, 적용 특약 등을 정리하고 관련 근거를 제시해 FP의 상담을 돕는다. 예를 들어 고객이 맹장 수술에 대한 보험금 지급 여부를 문의하면 해당 계약의 보장 범위와 지급 조건을 찾아준다. 과거 판매 상품의 보장내용도 조회할 수 있어 가입 시기와 관계없이 고객의 보장내용을 안내할 수 있도록 했다.\n신계약 체결에 필요한 정보도 제공한다. 가입 가능 연령과 가입한도, 인수심사 기준 등을 안내해 담당 부서에 문의하던 절차를 줄였다. 야간이나 주말에도 관련 정보를 조회할 수 있어 고객 상담의 시간적 제약을 덜었다.\n한화생명 영업지원시스템의 사용법도 AI에 물어볼 수 있도록 했다. 외국인 고객의 보험금 청구나 계약자 변경 등 복잡한 업무의 처리 방법을 안내해 FP가 관련 절차를 찾아보는 과정을 간소화했다.\n계약체결 이후에는 보험금 청구와 계약 변경 등 사후관리 업무를 지원한다. 필요한 처리 절차를 안내하고 관련 업무 화면으로 연결해 여러 시스템을 오가며 정보를 찾아야 했던 불편을 줄였다.\n또 고객관리에 AI를 접목했다. 고객의 계약정보와 관리 이력을 분석해 오랫동안 연락하지 않았거나 추가 관리가 필요한 고객을 찾아준다. 보험수익자 지정 현황 등 확인이 필요한 사항을 파악하고 고객별 관리 활동도 제안한다.\n고객의 관심사와 주요 이벤트를 반영한 맞춤형 메시지도 작성한다. 생활정보부터 계약 관련 안내까지 고객별 특성에 맞는 문구를 생성하며 FP가 내용을 확인하고 수정한 뒤 발송하는 방식이다.\n오지영 한화생명 가치성장부문 부사장은 “AI FP비서는 설계사의 경험과 전문성에 AI의 정보 처리 능력을 더해주는 새로운 영업 파트너”라며 “영업현장의 목소리를 반영해 기능을 고도화하고 설계사와 고객 모두가 변화를 체감할 수 있는 AI 서비스를 지속적으로 선보이겠다”고 말했다.\n오윤환 기자 yhwan@insweek.co.kr",
+      "title": "현대해상, 장기보험 보상 조직 통폐합… 관리직 줄여 효율화 - Chosunbiz",
+      "summary": "현대해상, 장기보험 보상 조직 통폐합… 관리직 줄여 효율화 Chosunbiz",
+      "content": "현대해상(001450)이 장기보험 보상 조직을 통폐합하고 관리직을 줄이는 조직 개편을 진행한 것으로 파악됐다. 보험 손익이 악화하면서 수익 창출 부서가 아닌 보상 조직을 재편해 효율성을 높이려는 조치라는 해석이 나온다.\n8일 보험 업계에 따르면 최근 현대해상은 본사, 수도권, 중부권, 영남권에 각각 배치돼 있던 장기 손해사정부 4개를 수도권과 지방권 2개 장기 보상단으로 통합했다. 태스크포스(TF) 2곳을 신설해 각 보상단의 업무를 지원하는 방식으로 조직을 개편했다.\n조직 통합에 따라 장기 보상단은 상위 조직인 부문 직속으로 승격됐으나, 이 과정에서 관리자 직급은 부장급으로 동일하게 유지됐고 자리는 2개 줄었다. 현재까지 실무 인력 감축은 이뤄지지 않은 것으로 알려졌다.\n장기보험은 보험 기간이 3년 이상인 상품이며, 상해·질병 관련 의료비나 배상 책임으로 인한 손해 등을 보장한다. 보상 조직은 가입자가 보상금을 청구할 때 적정성을 검토한 뒤 실제 지급까지 진행하는 역할을 맡는다.\n손해보험 업계는 최근 비용 절감을 위해 보상 조직 효율화를 진행하고 있는 추세다. 지난해 삼성화재(000810)도 장기보험 보상팀 인원을 줄이고, 자회사인 삼성화재서비스에 업무를 일부 이관하기도 했다. 현대해상의 올해 3분기 누적 보험 손익은 9690억원으로 전년 동기 대비 76.2% 증가했다. 다만 지난해 보험 손익이 49.6% 급감한 데 따른 기저 효과로, 2024년 동기(1조909억원)와 비교하면 낮은 수준이다.\n현대해상 관계자는 \"업무 비효율 개선 차원에서 이 같은 조직 개편을 진행했다\"고 밝혔다.",
       "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SbTdlT0ptS294LXp2Y1p1OE9rWkpSSlZlTkFEbU9DYjdZVHRPaVFQRXFTcmdzZHd2LVlRS3FKSUpmeXhGRjFuZUZweWVUcndyUUlXLVlUS1RjR2Z5Z04zU2ZubndjNnNvMzBn?oc=5",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73292",
-      "publisher_url": "https://www.insweek.co.kr/news/articleView.html?idxno=73292",
-      "source": "보험신보",
-      "domain": "insweek.co.kr",
-      "published_at": "2026-12-08T00:36:02+00:00",
-      "content_fetched_at": "2026-12-08T01:23:52.963875+00:00"
-    },
-    {
-      "id": "bb8e01ce4641d553",
-      "category": "insurer",
-      "title": "삼성화재, ESG 우수기업 2년 연속 선정… CDP 기후변화 평가도 최고 등급 - 한국보험신문",
-      "summary": "삼성화재, ESG 우수기업 2년 연속 선정… CDP 기후변화 평가도 최고 등급 한국보험신문",
-      "content": "삼성화재가 ESG(환경·사회·지배구조) 평가에서 2년 연속 우수기업으로 선정되고 글로벌 기후변화 대응 평가에서도 최고 등급을 획득했다.\n삼성화재는 한국ESG기준원(KCGS)이 실시한 2026년 ESG 평가에서 통합 A등급을 획득하고, ESG 우수기업에 2년 연속 선정됐다고 8일 밝혔다.\n삼성화재는 이번 평가에서 환경(E)과 사회(S) 부문에서 각각 A+등급, 지배구조(G) 부문에서 A등급을 받았다. 손해보험업계에서 한국ESG기준원 ESG 우수기업에 2년 연속 선정된 것은 삼성화재가 처음이다.\n한국ESG기준원은 기업의 환경·사회·지배구조 부문을 종합적으로 평가하는 국내 ESG 평가기관이다. 올해는 코스피·코스닥 상장사 1020개사와 비상장사 67개사 등 총 1087개사를 대상으로 평가를 진행했다.\n글로벌 기후변화 대응 평가에서도 성과를 거뒀다. 삼성화재는 탄소정보공개프로젝트(CDP)가 발표한 2026년 기후변화 대응 평가에서 국내 보험업계 최초로 최고 등급인 A등급을 획득했다. CDP는 기업의 기후변화 대응 전략과 온실가스 배출 관리, 기후 리스크 및 기회 대응 등을 평가해 등급을 부여하는 글로벌 기관이다.\n삼성화재는 환경 부문에서 친환경·기후변화 관련 대재해 보험상품 확대와 고탄소 배출 업종에 대한 보험 인수심사(언더라이팅) 정책 이행, ESG 투자 확대 등을 추진하고 있다. 지속가능성기준위원회(KSSB)의 기후공시에 대비해 관련 정보 정비와 공시 강화도 진행하고 있다.\n사회 부문에서는 고객 중심의 상생금융과 교통안전문화 확산 활동을 추진하고 있다. 1993년부터 이어온 시각장애인 안내견 사업을 비롯해 교통사고 유자녀 장학사업, 음악 재능을 가진 장애 청소년 지원 등 사회공헌 활동도 진행하고 있다.\n지배구조 부문에서는 이사회의 독립성과 다양성, 전문성을 강화하고 주주가치 향상을 위한 로드맵을 제시하는 등 주주와 투자자의 신뢰를 높이기 위한 활동을 이어가고 있다.\n삼성화재 관계자는 “이번 성과는 ESG를 경영 전반에 내재화하고 지속적으로 실천한 결과”라며 “앞으로도 다양한 이해관계자의 신뢰를 바탕으로 지속가능한 가치를 창출할 수 있도록 ESG 경영을 강화하겠다”고 말했다.\n박성용 기자\n대한민국 보험과 은행, 금융을 읽는 [한국보험신문]",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMkpVN0ZDOEhHd1FtQlpvemg2MWZ1ZFRoOWJrVlhSNy15YjVhdGNrZjJ6UWNodTBCTlh3LS02cG5qMVh5aUhHVDc4YURrLTBudWRzVURjb1FrcEF2MmhBTVBCcjNvZ2l4X2Q00gFvQVVfeXFMUEFESVJaT2R4c3Zwd0VYdUFkSmxsdTJkV0tkSTNweXBVbG8tSEE0OFhJMGxVNFJDUHVkc3pBdEZvUGlyNExmbzNZaFVIa2twTlA0WkxqNWtXdU9ycjU5UWtoLXppSXJ0RW81M0psM3Fj?oc=5",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94268",
-      "publisher_url": "https://www.insnews.co.kr/news/articleView.html?idxno=94268",
-      "source": "한국보험신문",
-      "domain": "insnews.co.kr",
-      "published_at": "2026-12-07T23:56:20+00:00",
-      "content_fetched_at": "2026-12-08T07:27:39.591745+00:00"
+      "google_news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGlkNnZKck12OVE2LVZOWG04Zm5VZVpDbjQ1OURaOWJ3QjNJQzFZcGhzSjMtaGJFeEhVaFV0RGpvYWZ2SzROYi12akNVT0JEeVhCeFhZWF9sU1ZJMWxsQXFweG16cXJnYlZHY2FzRmxvS2VhQmZ4UlRkR0tNZzA1UdIBlAFBVV95cUxQWVJ5MDAzdTFhUHNHaVV0Y1V3d0ZqQUh1dTRfWjVfYXZaNjJ4RzVQQVJsblZwWXVCbG1ZYXZzeWdPX1JrenloekVLMTVKT3NBb1FNbHIwYmNJekE3RE4talFSaDVacWw1LVFzWXVWQzB0S2NaNll1cE1yT05SRkdFWkdoX1JlY25YOWprdVRRdy1wQ2pE?oc=5",
+      "url": "https://biz.chosun.com/stock/finance/2026/12/08/4UECGQADBZACJIK74ZXAXCFSBA/",
+      "publisher_url": "https://biz.chosun.com/stock/finance/2026/12/08/4UECGQADBZACJIK74ZXAXCFSBA/",
+      "source": "Chosunbiz",
+      "domain": "biz.chosun.com",
+      "published_at": "2026-12-08T01:15:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:28.343143+00:00"
     },
     {
       "id": "dc4ad5d734d5dd37",
@@ -653,6 +608,21 @@
       "content_fetched_at": "2026-12-05T07:19:44.483204+00:00"
     },
     {
+      "id": "d15fbf099ca08d8c",
+      "category": "policy",
+      "title": "[현장] 실손보험 문제 해결에 각계 머리 맞대, 금감원장 이찬진 \"개별 상품 차원 넘은 고민\" - 비즈니스포스트",
+      "summary": "[현장] 실손보험 문제 해결에 각계 머리 맞대, 금감원장 이찬진 \"개별 상품 차원 넘은 고민\" 비즈니스포스트",
+      "content": "",
+      "content_status": "download_failed",
+      "google_news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ZzFZWG5lSjd0Tms4c0tHTDZ3TmVnaHRtUElidGVSR2FuT0hjc0V2dlRybXNrd0hRclVELW5qXzdwdzdWREtuRHItaHlZXzNFOEdKb2VhYzBEYXI4QlZlRWY1RnZKZ19DZG01TVR6UVNTN0k?oc=5",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453653",
+      "publisher_url": "https://www.businesspost.co.kr/BP?command=article_view&num=453653",
+      "source": "비즈니스포스트",
+      "domain": "businesspost.co.kr",
+      "published_at": "2026-12-03T07:50:49+00:00",
+      "content_fetched_at": ""
+    },
+    {
       "id": "065b5690b698dca6",
       "category": "policy",
       "title": "1세대 실손의 교훈…금감원 \"보험상품 설계부터 제3자 리스크 관리\" - 머니투데이",
@@ -711,6 +681,36 @@
       "domain": "sentv.co.kr",
       "published_at": "2026-12-01T01:44:45+00:00",
       "content_fetched_at": "2026-12-04T19:15:16.681705+00:00"
+    },
+    {
+      "id": "83a0a09ac6f25d80",
+      "category": "insurer",
+      "title": "수익성 우려에… 교보생명, 악사손보 인수 장기 검토로 선회 - Chosunbiz",
+      "summary": "수익성 우려에… 교보생명, 악사손보 인수 장기 검토로 선회 Chosunbiz",
+      "content": "교보생명이 악사(AXA)손해보험 인수 결정을 유보하고 장기 검토에 들어간 것으로 알려졌다. 교보생명은 당초 내년 1분기 중 인수 여부를 결정할 계획이었다. 그러나 악사손보의 수익성이 높지 않다고 판단한 데다 인수 가격을 둘러싼 협상도 진척이 더딘 것으로 전해졌다.\n1일 보험 업계에 따르면 교보생명은 자문사인 KB증권과 지난달 악사손보 실사를 마치고 프랑스 악사그룹과 인수 관련 협상을 진행하고 있다.\n프랑스 악사그룹은 3000억원 이상의 매각가를 희망하고 있으며, 가격을 낮출 의사는 크지 않은 것으로 알려졌다. 교보생명은 악사손보의 적자가 지속되고 있는 데다 사업 포트폴리오가 장기보험보다 자동차보험에 치우쳐 있어 향후 수익성 개선 여지가 크지 않다고 판단한 것으로 전해졌다. 악사손보는 지난해 338억원의 순손실을 기록했다. 같은 기간 보험손실 규모는 583억원에 달했다.\n악사손보의 전체 사업에서 자동차보험이 차지하는 비중은 80%대인 것으로 추산된다. 삼성화재(000810)·DB손해보험(005830)·현대해상(001450)·KB손해보험 등 대형 손보사 4곳의 올해 1~10월 누적 자동차보험 손해율은 단순 평균 84.3%로 집계됐다. 최근 자동차보험 업황이 악화하며 손익분기점으로 여겨지는 80%를 상회하고 있다.\n교보생명은 지난 2021년에도 악사그룹과 악사손보 인수 협상을 진행했으나 거래가 무산된 바 있다. 당시에도 악사그룹 측이 제시한 3000억원 안팎의 매각가를 교보생명이 받아들이지 않은 것으로 전해졌다. 교보생명이 신중한 태도를 보이면서 이번 거래의 성사 여부도 불투명해진 상황이다.\n업계 관계자는 \"이번 거래도 한국 시장에서 철수하려는 악사 측의 제안으로 추진된 것으로 알고 있다. 교보생명은 인수에 큰 관심을 보이지 않는 분위기\"라고 밝혔다.",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb01wZWt5UzRzRm5VV25ySklVRmQyejVGRlB1YjRZNDl0UWJoOWRZdlpWczJUT2Q1ZUl1SkNZUE5PalRIZ1ktcElmU0VhSEplSXpsSEVnYjU3UEZxN1lva1dVSjNjdURFRHQ2WEJ6MG9wSDZMY29oVXFBcTdTaW1WeNIBlAFBVV95cUxQaTNJaFltbE1JM0VyRl9wYndjQzdGLXdoOHNkdFlBb2RpODdiTE01Nkd4WUlsZm8xbjRSZkt4cGVzc3JBelZNYmo0eWQtb0ZQNVVrcTIwenRZNkxlbURNN3RPQ0x1ZlVjRlhJZ1p4LXRleEhYaEhBeUd6R3NLTDBMakgxcWhnSE1vZzNmUU1yVFFHOThP?oc=5",
+      "url": "https://biz.chosun.com/stock/finance/2026/12/01/VG7DRBQSQ5GYFICMC3NMZ7TLMU/",
+      "publisher_url": "https://biz.chosun.com/stock/finance/2026/12/01/VG7DRBQSQ5GYFICMC3NMZ7TLMU/",
+      "source": "Chosunbiz",
+      "domain": "biz.chosun.com",
+      "published_at": "2026-12-01T01:31:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:35.143528+00:00"
+    },
+    {
+      "id": "e56312841da4159b",
+      "category": "hospital",
+      "title": "분당서울대병원, '한미혁신 R&D' 선정… 하버드·UCSD와 췌장암 치료 플랫폼 개발 - 보건신문",
+      "summary": "분당서울대병원, '한미혁신 R&D' 선정… 하버드·UCSD와 췌장암 치료 플랫폼 개발 보건신문",
+      "content": "분당서울대병원이 보건복지부 주관 '2026년도 연구중심병원 한미혁신성과창출 R&D' 사업에 최종 선정되어 세계적 연구기관들과 함께 난치성 췌장암 첨단치료 플랫폼 개발에 착수한다.\n이번 연구는 소화기내과 이종찬 교수가 총괄책임을 맡았으며, 2026년 7월부터 2028년 12월까지 2년 6개월간 총 70억 원의 연구비가 투입된다. 핵심 과제는 근적외선(NIR-II)에 정밀 반응하는 '카이랄 금 나노입자' 및 이를 주입하는 '광탐침 디바이스'를 개발해 종양 미세환경을 개선하는 최첨단 췌장암 치료 시스템 구축이다.\n연구팀이 도입하는 카이랄 금 나노입자는 플라스몬 특성이 최적화되어 빛에 대한 반응성과 정밀도가 뛰어나다. 미세 암 조직을 정밀 영상화하는 것은 물론, 빛 에너지를 활용해 암세포를 효과적으로 직접 파괴할 수 있어 치료가 까다로운 췌장암을 넘어 향후 다양한 고형암으로 범위를 확장할 방침이다.\n이번 연구에는 국내외 산·학·연·병 최정상급 기관들이 결집했다. 미국 측에서는 하버드 의과대학과 UC 샌디에이고(UCSD) 연구진이 참여하며, 국내에서는 서울대, 건국대, KAIST 및 파인메딕스, 제이엔피메디 등 기업이 공동으로 연구를 수행한다.\n이종찬 총괄연구책임자는 \"이번 과제 선정은 국내외 최고 수준 기관들의 역량을 한데 모은 결실\"이라며 \"글로벌 공동연구를 통해 초기 발견이 어렵고 예후가 안 좋은 췌장암 환자들에게 실질적이고 혁신적인 치료 대안을 제시하겠다\"고 밝혔다.\nCopyright @보건신문 All rights reserved.",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IbktiSGU3MmtwWUpHSXlxZEVTUF9FcmlNX215MTFSWlFrZ2xYNjJmZ2E3Uy1oWE5ESFlpS01zcXhYUW9jQVpBaF9nQlhYNEJIalhTZG9Xd0NRUEpKOXB3SEVkRQ?oc=5",
+      "url": "https://www.bokuennews.com/m/m_article.html?no=283096",
+      "publisher_url": "https://www.bokuennews.com/m/m_article.html?no=283096",
+      "source": "보건신문",
+      "domain": "bokuennews.com",
+      "published_at": "2026-11-26T18:11:21+00:00",
+      "content_fetched_at": "2026-12-08T19:09:36.993074+00:00"
     },
     {
       "id": "0e3d889547104ac5",
@@ -953,21 +953,6 @@
       "content_fetched_at": "2026-12-04T19:15:44.814321+00:00"
     },
     {
-      "id": "a4f7b9eae456af7b",
-      "category": "general",
-      "title": "국회·의료기관평가인증원·정책학회, 보건의료정책 발전 위해 맞손 - 의학신문",
-      "summary": "국회·의료기관평가인증원·정책학회, 보건의료정책 발전 위해 맞손 의학신문",
-      "content": "[의학신문·일간보사=이재원 기자] 국회 보건의료발전연구회와 의료기관평가인증원, 한국정책학회가 국민건강 증진과 보건의료정책 발전을 위해 협력체계를 구축했다. 보건의료 현장의 전문성과 학계의 정책 연구 역량, 국회의 입법 기능을 연계해 실효성 있는 보건의료정책을 마련한다는 취지다.\n국회 보건의료발전연구회와 의료기관평가인증원, 한국정책학회는 3일 국회에서 '보건의료정책 발전 및 국민건강증진을 위한 업무협약'을 체결했다.\n이번 협약은 보건의료 현안에 대한 공동 연구와 정책 개발을 활성화하고, 국민건강 증진과 보건의료체계의 지속가능한 발전에 기여하기 위해 마련됐다.\n특히 정책 연구와 입법, 의료현장의 제도 이행을 연계함으로써 보건의료정책이 단순한 논의에 그치지 않고 실질적인 제도 개선으로 이어질 수 있도록 협력한다는 점에서 의미가 있다.\n협약에 따라 세 기관은 ▲국민건강증진 및 보건의료체계 발전을 위한 정책적 공감대 형성 ▲국가 보건의료정책 및 관련 제도에 관한 학술·정책적 이해 증진 ▲보건의료의 질 향상과 의료서비스의 신뢰성 제고를 위한 정책적 관심과 의견 교류 ▲국민의 건강과 보건의료 발전에 관련된 주요 정책 현안에 대한 상호 이해 증진 ▲그 밖에 협약 목적에 부합한다고 인정되는 사항 등에 협력하기로 했다.\n이를 위해 각 기관은 상호 존중과 협력을 바탕으로 실질적인 협력체계를 구축하고, 고유 업무와 전문성을 존중하면서 정책적·학술적 협력을 추진할 예정이다.\n또한 기관별 독립성과 전문성을 유지하면서 공공성과 공익성을 고려해 협약의 취지를 실현한다는 방침이다.\n이날 협약식에는 오태윤 의료기관평가인증원장, 이석환 한국정책학회장, 정재훈 국회 보건의료발전연구회 회장(아주편한병원 병원장), 김용성(더불어민주당 서미화 의원실 보좌관)·원종용(국민의힘 한지아 의원실 보좌관) 회장 등 주요 관계자들이 참석했다.\n정재훈 국회 보건의료발전연구회 공동회장은 이번 협약을 계기로 정책 제안이 실제 입법과 제도 개선으로 이어질 수 있도록 노력하겠다는 뜻을 밝혔다.\n정 회장은 \"국회 보건의료발전연구회는 국민에게 도움이 되는 보건의료정책을 입법부와 전문가들이 함께 고민하고 실질적인 결과를 만들어내기 위해 출발했다\"며 \"토론회나 세미나가 일회성 행사에 그쳐서는 안 된다는 것이 연구회의 중요한 원칙\"이라고 설명했다.\n이어 \"그동안 논의된 자료를 축적해 국정감사와 정부 부처와의 소통 과정에서 정책에 반영될 수 있도록 노력해 왔다\"며 \"이번 협약을 시작으로 좋은 정책 제안들이 실질적인 입법과 제도 개선으로 이어져 국민에게 도움이 될 수 있도록 하겠다\"고 강조했다.\n김용성 국회 보건의료발전연구회 공동회장도 \"국회의원과 여야 보좌진들이 함께 국민건강 증진을 위해 법적·정책적으로 발전시킬 수 있는 방안을 고민할 것\"이라며 협력 의지를 나타냈다.\n원종용 국회 보건의료발전연구회 공동회장은 \"앞으로 정책 협약식을 통해 꾸준히 협력을 이어갈 수 있었으면 좋겠다\"고 강조했다.\n오태윤 의료기관평가인증원장은 의료서비스의 질 향상과 환자안전을 위한 정책적 협력의 중요성을 강조했다.\n오 원장은 \"의",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oaFNNVG9aTHBQVnkzY1JkeHpZVGllbEZ1ckZBMFVqRkRwb3JlSURyUGRaOS0ybGFvOW5HcHRIU1BpY1ZIdUp4U2tJdGt5UmNMLVlhemsyM2FIXzhSX1NJcWNFVHhYU04yNFE?oc=5",
-      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3015534",
-      "publisher_url": "https://www.bosa.co.kr/news/articleView.html?idxno=3015534",
-      "source": "의학신문",
-      "domain": "bosa.co.kr",
-      "published_at": "2026-11-03T08:00:00+00:00",
-      "content_fetched_at": "2026-12-07T07:44:47.705110+00:00"
-    },
-    {
       "id": "c627b802168ec1bc",
       "category": "hospital",
       "title": "삼성서울병원 스마트헬스케어연구소, 국제심포지엄 20일 개최 - MEDI:GATE NEWS",
@@ -981,6 +966,21 @@
       "domain": "medigatenews.com",
       "published_at": "2026-11-03T08:00:00+00:00",
       "content_fetched_at": "2026-12-08T13:28:54.188618+00:00"
+    },
+    {
+      "id": "a4f7b9eae456af7b",
+      "category": "general",
+      "title": "국회·의료기관평가인증원·정책학회, 보건의료정책 발전 위해 맞손 - 의학신문",
+      "summary": "국회·의료기관평가인증원·정책학회, 보건의료정책 발전 위해 맞손 의학신문",
+      "content": "[의학신문·일간보사=이재원 기자] 국회 보건의료발전연구회와 의료기관평가인증원, 한국정책학회가 국민건강 증진과 보건의료정책 발전을 위해 협력체계를 구축했다. 보건의료 현장의 전문성과 학계의 정책 연구 역량, 국회의 입법 기능을 연계해 실효성 있는 보건의료정책을 마련한다는 취지다.\n국회 보건의료발전연구회와 의료기관평가인증원, 한국정책학회는 3일 국회에서 '보건의료정책 발전 및 국민건강증진을 위한 업무협약'을 체결했다.\n이번 협약은 보건의료 현안에 대한 공동 연구와 정책 개발을 활성화하고, 국민건강 증진과 보건의료체계의 지속가능한 발전에 기여하기 위해 마련됐다.\n특히 정책 연구와 입법, 의료현장의 제도 이행을 연계함으로써 보건의료정책이 단순한 논의에 그치지 않고 실질적인 제도 개선으로 이어질 수 있도록 협력한다는 점에서 의미가 있다.\n협약에 따라 세 기관은 ▲국민건강증진 및 보건의료체계 발전을 위한 정책적 공감대 형성 ▲국가 보건의료정책 및 관련 제도에 관한 학술·정책적 이해 증진 ▲보건의료의 질 향상과 의료서비스의 신뢰성 제고를 위한 정책적 관심과 의견 교류 ▲국민의 건강과 보건의료 발전에 관련된 주요 정책 현안에 대한 상호 이해 증진 ▲그 밖에 협약 목적에 부합한다고 인정되는 사항 등에 협력하기로 했다.\n이를 위해 각 기관은 상호 존중과 협력을 바탕으로 실질적인 협력체계를 구축하고, 고유 업무와 전문성을 존중하면서 정책적·학술적 협력을 추진할 예정이다.\n또한 기관별 독립성과 전문성을 유지하면서 공공성과 공익성을 고려해 협약의 취지를 실현한다는 방침이다.\n이날 협약식에는 오태윤 의료기관평가인증원장, 이석환 한국정책학회장, 정재훈 국회 보건의료발전연구회 회장(아주편한병원 병원장), 김용성(더불어민주당 서미화 의원실 보좌관)·원종용(국민의힘 한지아 의원실 보좌관) 회장 등 주요 관계자들이 참석했다.\n정재훈 국회 보건의료발전연구회 공동회장은 이번 협약을 계기로 정책 제안이 실제 입법과 제도 개선으로 이어질 수 있도록 노력하겠다는 뜻을 밝혔다.\n정 회장은 \"국회 보건의료발전연구회는 국민에게 도움이 되는 보건의료정책을 입법부와 전문가들이 함께 고민하고 실질적인 결과를 만들어내기 위해 출발했다\"며 \"토론회나 세미나가 일회성 행사에 그쳐서는 안 된다는 것이 연구회의 중요한 원칙\"이라고 설명했다.\n이어 \"그동안 논의된 자료를 축적해 국정감사와 정부 부처와의 소통 과정에서 정책에 반영될 수 있도록 노력해 왔다\"며 \"이번 협약을 시작으로 좋은 정책 제안들이 실질적인 입법과 제도 개선으로 이어져 국민에게 도움이 될 수 있도록 하겠다\"고 강조했다.\n김용성 국회 보건의료발전연구회 공동회장도 \"국회의원과 여야 보좌진들이 함께 국민건강 증진을 위해 법적·정책적으로 발전시킬 수 있는 방안을 고민할 것\"이라며 협력 의지를 나타냈다.\n원종용 국회 보건의료발전연구회 공동회장은 \"앞으로 정책 협약식을 통해 꾸준히 협력을 이어갈 수 있었으면 좋겠다\"고 강조했다.\n오태윤 의료기관평가인증원장은 의료서비스의 질 향상과 환자안전을 위한 정책적 협력의 중요성을 강조했다.\n오 원장은 \"의",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oaFNNVG9aTHBQVnkzY1JkeHpZVGllbEZ1ckZBMFVqRkRwb3JlSURyUGRaOS0ybGFvOW5HcHRIU1BpY1ZIdUp4U2tJdGt5UmNMLVlhemsyM2FIXzhSX1NJcWNFVHhYU04yNFE?oc=5",
+      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3015534",
+      "publisher_url": "https://www.bosa.co.kr/news/articleView.html?idxno=3015534",
+      "source": "의학신문",
+      "domain": "bosa.co.kr",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "content_fetched_at": "2026-12-07T07:44:47.705110+00:00"
     },
     {
       "id": "359ccb6e9f6f37f2",
@@ -1028,21 +1028,6 @@
       "content_fetched_at": "2026-12-08T01:24:39.296725+00:00"
     },
     {
-      "id": "2e9f49d4213b9acb",
-      "category": "medical",
-      "title": "[병원계 소식] 10월 21일 - 의사신문",
-      "summary": "[병원계 소식] 10월 21일 의사신문",
-      "content": "■순천향대 부천병원에 찾아온 ‘테디베어 바자회’···치유의 공간에 행복을 더하다\n순천향대 부천병원이 지난 12일부터 17일까지 ‘테디베어 바자회’를 개최해, 환자와 내원객, 교직원의 일상에 작은 행복을 더했다. 본관 1층 로비 및 1층 외부 공간에서 바자회가 열렸으며, 본관 1층 입구 및 행복정원에 포토존을 마련했다.\n이번 바자회는 병원을 몸을 치료하는 것을 넘어 마음까지 쉬어 가는 치유의 공간으로 만들자는 취지에서 마련됐다. 행사 기간에는 병원 곳곳에 ‘사랑과 위로’를 상징하는 테디베어 포토존을 꾸며, 내원객들이 잠시나마 미소 짓고 기념사진을 남길 수 있도록 했다. 단순한 물품 판매를 넘어, 병원 안에서 문화 행사를 즐기고 사회공헌에도 동참할 수 있도록 구성했다.\n바자회에서는 테디베어 인형을 비롯해 식음료, 키캡 등 맞춤형 소품과 생활용품을 판매했다. 총 판매 금액 91,508,700의 10%인 9,150,870원이 병원 자선 기부금으로 적립됐으며, 사회공헌기금으로 사용될 예정이다.\n행사에 참여한 환아는 “테디베어 바자회가 낯선 병원 생활 속에 작은 행복이 되었다”며 참여 소감을 전했다.\n문종호 순천향대 부천병원장은 “테디베어가 환자와 보호자, 교직원에게 일상 속 작은 행복과 따뜻한 위로가 되길 바라는 마음으로 이번 바자회를 마련했다”며 “앞으로도 병원이 마음까지 치유하는 공간이 되도록 다양한 문화 행사를 이어가겠다”고 말했다.\n■SCL헬스케어-대구보건대, 바이오헬스 전문 인력 양성 ‘맞손’\n㈜SCL Healthcare(이하 SCL헬스케어)는 대구보건대학교와 지난 20일 보건의료 및 바이오헬스 분야의 전문 인력 양성을 위한 업무협약(MOU)을 체결했다고 21일 밝혔다.\n이번 협약은 교육부와 한국산업기술진흥원(KIAT)이 주관하는 '청년도약 인재양성 부트캠프 사업'의 일환으로 마련됐다. 양측은 해당 사업의 3대 특화 트랙 중 하나인 'AI 바이오헬스 연구지원 전문가 트랙'을 통해 임상시험 직무 전문 인력을 양성하고 원활한 취업 연계 체계를 구축하는 데 적극 협력할 방침이다.\n이에 따른 세부 협력 사항으로는 △임상시험 직무 맞춤형 교육과정 공동 개발 및 자문 △실전 프로젝트 수행을 위한 SCL헬스케어 소속 현장 전문가의 멘토 참여 △구직 청년(졸업생 및 유휴인력) 모집, 현장실습 및 인턴십 지원 △부트캠프 이수자 채용 연계 및 취업 지원 △기타 부트캠프 사업 활성화를 위한 인적·물적 자원 교류 등을 공동으로 추진한다.\n대구보건대는 보건의료 특성화 전문대학으로 최근 ‘청년도약 인재양성 부트캠프 사업’ 주관 대학으로 선정된 바 있다. 대학 측은 이번 사업을 통해 산업 현장에서 즉시 활용 가능한 AI 전환(AX) 보건의료 전문인력 배출에 역량을 집중하고 있다.\n이번 사업에 함께 참여하는 SCL헬스케어는 글로벌 임상시험 중심의 센트럴랩 서비스를 제공하며 신약 개발 전반의 정밀 분석 능력을 인정받고 있는 바이오 헬스케어 기업이다. 최근 식품의약품안전처(이하 식약처)로부터 임상시험검체분석기관(GCLP) 지정 범위에 ‘질량분석’ 항목을 추가 승인받아 ",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rVVgyVDlfZ05zSThDUVIwVXBUaW85UFJDMkZhdkV4TE85Y2FCRXF5dXB2Q3Q4T1UtNWd6aVo3Y3dVOXh2d19WeUpWUXliZTYxeFFIMFRUandTd0IxTndlbVpEdEFTYlJoWC10b1A1SQ?oc=5",
-      "url": "http://www.doctorstimes.com/news/articleView.html?idxno=240605",
-      "publisher_url": "http://www.doctorstimes.com/news/articleView.html?idxno=240605",
-      "source": "의사신문",
-      "domain": "doctorstimes.com",
-      "published_at": "2026-10-21T07:00:00+00:00",
-      "content_fetched_at": "2026-12-08T13:28:56.160819+00:00"
-    },
-    {
       "id": "8da3f1db338199b5",
       "category": "general",
       "title": "한국보건의료정보원 법적 근거 마련 추진 - 의학신문",
@@ -1056,6 +1041,21 @@
       "domain": "bosa.co.kr",
       "published_at": "2026-10-20T07:00:00+00:00",
       "content_fetched_at": "2026-12-07T07:44:51.629182+00:00"
+    },
+    {
+      "id": "2df06d503be0cb76",
+      "category": "industry",
+      "title": "펫보험 가입 늘지만 수익성은 미지수…행동교정 효과에 관심 - 라이센스뉴스",
+      "summary": "펫보험 가입 늘지만 수익성은 미지수…행동교정 효과에 관심 라이센스뉴스",
+      "content": "라이센스뉴스 = 이소라 기자 | 국내 펫보험 시장이 빠르게 성장하고 있지만 보험사들의 수익성 확보는 여전히 과제로 꼽힌다. 가입자와 보험료 수입이 함께 늘어나는 가운데 손해율 관리의 어려움과 판매비용이 이익 창출에 부담을 주고 있어서다.\n16일 보험업계에 따르면 지난해 말 국내 펫보험 보유계약은 25만1822건으로 전년 대비 55.3% 증가했다. 원수보험료도 1287억원으로 61.1% 늘었다. 반면 전체 반려동물 대비 보험 가입률은 3.2% 수준에 그쳐 시장 확대 여지는 여전히 큰 것으로 평가된다.\n◆외형 커지는 펫보험…손해율·판매비용 관리 과제\n외형 성장에도 안정적인 이익을 내기까지는 과제가 적지 않다. 동물병원마다 진료비 편차가 크고 보험금 지급을 예측할 통계도 충분히 축적되지 않아 적정 보험료 산출에 어려움이 있다는 지적이다. 보험료 인상이나 보장 축소로 손해율 개선을 기대할 수 있지만 신규 가입 수요에 영향을 미칠 가능성도 있다.\n판매 과정에서 발생하는 비용도 고려해야 할 요인이다. 펫보험은 보험료 규모가 상대적으로 작아 계약당 판매 수익이 제한적인 반면 고객 상담과 사후 관리에는 일정한 비용이 들어간다. 설계사 등 기존 판매채널에서 영업 효율을 확보하기가 쉽지 않은 이유다.\n온라인 플랫폼을 통한 판매 역시 기대만큼 성과를 내지 못하는 사례가 나타나고 있다. 올해 4월 기준 네이버페이 펫보험 비교·추천 서비스에 참여했던 대형 손해보험사 5곳 중 3곳이 이탈한 것으로 보도됐다. 플랫폼 수수료와 상품 판매에 따른 비용 부담 등이 제휴 유지에 영향을 미쳤을 가능성이 제기된다.\n보험사 입장에서는 플랫폼을 통해 신규 고객을 유치하더라도 수수료와 운영비가 늘어나면 실질적인 이익을 기대하기 어렵다. 온라인 판매가 기존 영업망보다 항상 효율적이라고 보기 어려운 만큼 계약 유입 규모와 함께 고객 확보에 투입되는 비용을 살펴볼 필요가 있다.\n◆사고 예방에 행동교정 접목…보험사 수익 개선 효과는 미지수\n판매채널 효율화와 별개로 가입 이후 사고 위험을 줄이려는 접근도 관심을 끌고 있다. 최근에는 반려견 행동교정과 사회화 교육을 보험에 접목해 사고 예방과 장기 가입을 유도하는 방안이 제시됐다.\n보험연구원은 지난 12일 발표한 ‘생애 초기 사회화와 펫보험의 역할’ 보고서에서 행동교정 프로그램과 펫보험의 연계 필요성을 제기했다. 반려견의 문제행동을 줄여 양육 포기와 배상책임 사고를 예방하고 보험계약의 장기 유지에도 긍정적인 영향을 줄 수 있다는 취지다.\n농림축산식품부의 ‘2025년 동물복지에 대한 국민의식조사’에 따르면 반려동물 양육자의 17.9%가 양육 포기나 파양을 고려한 경험이 있었다. 주요 이유로는 행동문제(42.7%)와 예상보다 많은 지출(35.2%)이 꼽혔다.\n행동교정을 보장하는 보험상품은 이미 출시된 바 있다. DB손해보험은 지난해 5월 ‘개물림사고 행동교정훈련비 보장’ 담보를 선보이고 같은 해 7월 9개월의 배타적 사용권을 획득했다. 반려견이 개물림 사고를 일으켜 법적 배상책임이 발생한 뒤 행동교정 훈련을 받으면 관련 비용을 보장하는 방식이다",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qNkhveEEyUlpZR19PRTZJdzZIQmE1VEFxMHZHYkNTLUFkT3pQd29RSFluZmNnU3UtU2RXUzNySmo4RjhWMUNZN3RYckZuQmpxczdyR0xOUEhZOHI0TEdzcFFOdjV3dW1XWEQw?oc=5",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=209785",
+      "publisher_url": "https://www.lcnews.co.kr/news/articleView.html?idxno=209785",
+      "source": "라이센스뉴스",
+      "domain": "lcnews.co.kr",
+      "published_at": "2026-10-18T07:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:43.187315+00:00"
     },
     {
       "id": "ce83b6dd930eaa7d",
@@ -1193,21 +1193,6 @@
       "content_fetched_at": "2026-12-02T14:18:32.068112+00:00"
     },
     {
-      "id": "03a5edb7f2606708",
-      "category": "hospital",
-      "title": "서울대병원, 한국형 ARPA-H 4개 과제 참여…AI·유전자치료 연구 - 메디포뉴스",
-      "summary": "서울대병원, 한국형 ARPA-H 4개 과제 참여…AI·유전자치료 연구 메디포뉴스",
-      "content": "서울대학교병원이 필수의료 인공지능과 초정밀 유전자치료, 희귀 유전질환, 지역 암관리 등 보건의료 난제 해결을 위한 국가 연구개발 과제 4건에 참여한다.\n서울대병원은 보건복지부와 한국보건산업진흥원 K-헬스미래추진단이 지원하는 ‘한국형 ARPA-H 프로젝트’에서 2개 과제의 주관연구기관과 2개 과제의 공동연구기관으로 선정됐다고 21일 밝혔다.\n병원이 주관하는 과제는 ‘지역·필수·공공의료 확장 중심의 에이전틱 AI 오케스트레이션 생태계 구축 및 실증(CHAIN)’과 ‘한국인 유전성 망막질환 다빈도 변이 대응 원루프형 유전자교정 정밀치료 플랫폼 개발’이다.\nCHAIN 과제는 의료 에이전트 플랫폼 ‘KoreaHealth.ai’를 구축하고 5개 권역 책임의료기관 등에서 실증하는 사업이다. 서울대병원은 2030년까지 검증된 의료 에이전트 1000개를 무료로 공개·보급할 계획이다.\n유전성 망막질환 과제에서는 롱리드 전장유전체분석과 유전자교정 기술을 활용해 진단부터 치료 후보 설계·검증까지 연결하는 초정밀 치료 플랫폼 개발을 추진한다.\n서울대병원은 공동연구기관으로 희귀 유전질환 환자의 임상 데이터를 기반으로 한 유전자교정 치료제 개발과 지역 암환자의 위험을 층화하고 인공지능 기반 암관리 네트워크를 실증하는 과제에도 참여한다.\n병원은 의료 데이터와 임상 연구 역량을 활용해 각 과제의 실증과 임상 적용 기반을 마련하고, 국가 보건의료 난제 해결을 위한 연구개발을 추진할 방침이다.",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RaTI0dXplUjRxWVlBelFJNF9VM3ByRFU0bUoyRTl4Z1FUejhzRnJaS3ZzbTFNWWpuV3A3SV9fMTFKTEZMVXJGbWtYajB3aWxGcDBpMHFER19RQU5LMUYwaHNYZXc?oc=5",
-      "url": "https://www.medifonews.com/news/article.html?no=215994",
-      "publisher_url": "https://www.medifonews.com/news/article.html?no=215994",
-      "source": "메디포뉴스",
-      "domain": "medifonews.com",
-      "published_at": "2026-09-21T07:00:00+00:00",
-      "content_fetched_at": "2026-12-08T07:27:53.065527+00:00"
-    },
-    {
       "id": "f279d2ef92939ed0",
       "category": "hospital",
       "title": "삼성서울병원 세포∙유전자치료연구소, 제13회 국제 심포지엄 개최 - MEDI:GATE NEWS",
@@ -1266,21 +1251,6 @@
       "domain": "insnews.co.kr",
       "published_at": "2026-09-10T07:00:00+00:00",
       "content_fetched_at": "2026-12-02T14:18:35.147349+00:00"
-    },
-    {
-      "id": "2f042bd1dd908de1",
-      "category": "claim",
-      "title": "[이슈] 보험 분쟁 민원 48% 급증…금감원, 생·손보사 14곳 현장점검 - 폴리뉴스 Polinews",
-      "summary": "[이슈] 보험 분쟁 민원 48% 급증…금감원, 생·손보사 14곳 현장점검 폴리뉴스 Polinews",
-      "content": "보험금 지급 등을 둘러싼 보험 분쟁 민원이 급증하면서 금융감독원이 보험사들의 분쟁 처리 실태를 들여다보기 위한 현장 점검에 나섰다. 올해 상반기 보험 분쟁 접수 건수가 지난해보다 약 48% 증가한 가운데 금감원은 생명·손해보험사 14곳을 순차적으로 점검해 적체된 분쟁 해소와 소비자 피해 구제에 나설 방침이다.\n10일 금융권과 금융당국에 따르면 금감원은 보험 관련 부서가 함께 참여하는 '릴레이식 분쟁 현장 신속처리반'을 구성해 지난 7일부터 보험사들의 분쟁 처리 현황을 점검하고 있다.\nKB손해보험과 DB손해보험을 시작으로 오는 10월 30일까지 생명보험사 4곳과 손해보험사 10곳 등 총 14개 보험사를 순차적으로 점검할 계획이다.\n이번 조치는 보험상품 약관과 보험금 지급 기준 개선, 분쟁조정 인력 확충 등에도 보험 관련 분쟁이 계속 증가하고 있는 데 따른 것이다.\n올해 상반기 보험 분쟁 접수 건수는 1만5436건으로 지난해 같은 기간보다 4993건(47.8%) 증가했다. 같은 기간 처리 건수도 1만4062건으로 2832건(25.2%) 늘었지만 분쟁 접수 증가 속도를 따라가지 못하고 있다.\n보험금 누수를 막기 위해 보험사들이 지급 심사를 강화한 데다 인공지능(AI)을 활용하면서 소비자들의 분쟁 접수 문턱이 낮아진 점 등이 영향을 미친 것으로 분석된다.\n금감원은 이달 중 AI 기반 민원·분쟁 처리 서비스를 시범 운영하는 동시에 신속처리반을 통해 보험사에 쌓여 있는 분쟁을 신속하게 해소한다는 방침이다.\n앞서 금감원은 보험사들로부터 분쟁 유발 요인 제거 방안과 분쟁 발생 추이 분석, 관리 목표 등을 담은 '분쟁 민원 관리 전략'을 제출받았다. 금융회사 스스로 분쟁 발생 원인을 분석하고 대응 방안을 마련하도록 한 것이다.\n이번 현장 점검에서는 각 보험사가 제출한 관리 전략이 실제 분쟁 발생 원인을 제대로 반영하고 있는지와 계획대로 이행되고 있는지를 집중적으로 살펴볼 예정이다. 미흡한 부분이 발견되면 현장에서 즉시 보완하도록 지도한다.\n보험사와의 면담을 통해 개별 분쟁의 처리 방향도 협의한다. 신속처리반에는 분쟁 전담 인력뿐 아니라 자동차보험과 실손보험 등 주요 보험상품 감독·제도 담당 인력도 참여한다.\n단순히 개별 민원을 처리하는 데 그치지 않고 현장 점검 과정에서 반복적으로 발생하는 분쟁의 원인을 찾아 약관이나 보험금 지급 기준 등 제도 개선으로 연결하기 위해서다.\n특히 분쟁이 빠르게 증가하고 있는 만큼 보험금 지급 심사 과정에서 소비자에게 불합리한 피해가 발생하고 있는지 여부도 주요 점검 대상이 될 전망이다.\n금감원 관계자는 \"현장에서 소비자 피해 등 문제점을 확인할 경우 검사국과 연계해 신속히 시정 조치하고 피해 구제에 나설 것\"이라고 밝혔다.\n[폴리뉴스 김지혜 기자]",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tdGI1SEMxTFFidGg3SEU2RW5tVmwzZmxQWWtCS2pZenpQTVVCcHNmRVY3c0E2NXZ5a0tBRzNKMnYyNmVtRUpLOWFTMWQ1OVRMV3pXWWlvUFZBRXpSa3FJNzNTUGV0ME5Db0l5T2x3?oc=5",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=742707",
-      "publisher_url": "https://www.polinews.co.kr/news/articleView.html?idxno=742707",
-      "source": "폴리뉴스 Polinews",
-      "domain": "polinews.co.kr",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "content_fetched_at": "2026-12-08T07:27:58.510860+00:00"
     },
     {
       "id": "713896372a77b4ef",
@@ -1508,21 +1478,6 @@
       "content_fetched_at": "2026-12-07T13:28:35.736305+00:00"
     },
     {
-      "id": "11bc0a5870254331",
-      "category": "industry",
-      "title": "대형 손보사, 상반기 자동차보험 손해율 일제히 악화 - 전자신문",
-      "summary": "대형 손보사, 상반기 자동차보험 손해율 일제히 악화 전자신문",
-      "content": "올해 상반기 자동차보험 손해율이 악화된 것으로 나타났다. 여름철 집중호우 시기가 이어지며 손해율이 더욱 악화될 것이란 전망이 나온다.\n22일 손해보험업계에 따르면 올 상반기까지 자동차보험 시장 점유율 85%를 보유하고 있는 대형 손해보험사(삼성화재, DB손해보험, 현대해상, KB손해보험) 누적 자동차보험 손해율이 모두 상승한 것으로 나타났다.\n회사별로는 올해 삼성화재 상반기 누계 손해율이 84.3%로 전년 동기(83.3%) 대비 1.0%포인트(P) 악화됐다. DB손해보험과 현대해상 누적 손해율은 각각 85.1%, 84.1%로 전년 5월(81.7%, 83.3%)보다 3.4%P, 0.8%P씩 상승했다.\n같은 기간 KB손해보험 손해율도 82.3%에서 84.6%까지 2.3%P 악화된 모습이다. 손해율은 사고 보상 총액을 수입보험료로 나눈 비율로, 통상 업계는 손해율 80%를 보험사 손익분기점으로 보고 있다. 이미 적자가 발생하고 있는 셈이다.\n박진혁 기자 spark@etnews.com\n- ET Events",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uWTkyS0g0NGcwNVBiQnVpM2FVQmpEc0RuelZXcEhsQU9RWEkzTHN4Nk5JRnpXRjUxMmVjN1Y1QWxRdHFVaU9fZ2FiU0ZsZw?oc=5",
-      "url": "https://www.etnews.com/20260722000118",
-      "publisher_url": "https://www.etnews.com/20260722000118",
-      "source": "전자신문",
-      "domain": "etnews.com",
-      "published_at": "2026-07-22T07:00:00+00:00",
-      "content_fetched_at": "2026-12-05T13:10:38.068271+00:00"
-    },
-    {
       "id": "7656ca7d3063c526",
       "category": "general",
       "title": "지역·필수의료 공백 메운다...정부, 'AI 기본의료 전략' 발표 - 의학신문",
@@ -1553,21 +1508,6 @@
       "content_fetched_at": "2026-12-08T13:29:02.522108+00:00"
     },
     {
-      "id": "beb5a502c17cab06",
-      "category": "industry",
-      "title": "태국 의료비 급등, 보험업계 부담 가중 - 한국보험신문",
-      "summary": "태국 의료비 급등, 보험업계 부담 가중 한국보험신문",
-      "content": "태국에서 의료 인플레이션이 10%를 넘어서면서 건강보험 시장의 지속가능성에 대한 우려가 커지고 있다. 의료비 상승률이 전체 물가상승률을 크게 웃돌면서 가계 부담뿐 아니라 보험사의 손해율 관리와 보험료 조정 압력도 확대되는 분위기다.\n의료비 상승은 가계의 의료비 부담과 장기 건강관리 계획에 직접적인 영향을 줄 수 있다. 특히 공공부문과 공무원 의료비 지출 수요까지 늘어날 가능성이 제기되면서 향후 의료예산 배분에도 부담 요인으로 작용할 수 있다는 분석이 나온다.\n태국 보험업계 관계자는 “의료비가 오르고 보험금 청구가 늘어나면 보험사의 손해율이 상승할 수밖에 없다”며 “이는 건강보험 상품의 보험료 인상 압력으로 이어질 수 있다”고 말했다.\n태국 보험위원회(Office of Insurance Commission, OIC)와 보험업계는 건강보험의 지속가능성과 소비자 부담 완화 사이에서 균형을 찾는 데 주력하고 있다. 태국생명보험협회도 공공·민간 부문 간 협력을 강화하며 의료비 상승에 대응 방안을 논의 중이다.\n과도한 의료비 지출을 억제하기 위한 제도적 조치도 시행되고 있다. OIC는 보험금 청구가 비정상적으로 높은 가입자를 대상으로 일정 기준을 초과하는 의료비 일부를 본인이 부담하도록 하는 공동부담 지침을 도입했다.\n업계는 이 조치가 불필요한 의료서비스 이용을 줄이고 보험금 지급 부담을 관리하기 위한 취지라고 설명했다. 태국 보험업계는 의료 인플레이션이 단순한 비용 상승을 넘어 건강보험 시장의 구조적 리스크로 확대될 가능성에 주목하고 있다.\n፠ 본 기사는 한국보험신문과 Asia Insurance Review(AIR)의 전략적 제휴에 따라 AIR의 보도 내용을 요약 정리한 것입니다.\n[AIR-한국보험신문 제휴] 정리=조이린 기자\n대한민국 보험과 은행, 금융을 읽는 [한국보험신문]",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LZlNJRkJtRjdndDZIX0JZbVlQTkREaFUzSE5CVHNYdnZVVHduVWxuc2xXUkhhU2lndTRBUjdFbnFMTXF3SzQyWXJSZGxUSWN3S2dPZjQxWDBjVjBxZ0hRNFVUeDVyX0ZoOHhJ0gFvQVVfeXFMTnRnbXRQeHQyREQ1N1JfNW9KT2NITXRJdklsenBxT1VFLVZ6Q21oRlRGdHJGQ3dHY05VYUFiOFp2UTdNS0xFVUZ0N0xTOExRT3VFR1ZDMVlhQldURlE0U3hXUWhlME5rbkswejllY3pB?oc=5",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=91460",
-      "publisher_url": "https://www.insnews.co.kr/news/articleView.html?idxno=91460",
-      "source": "한국보험신문",
-      "domain": "insnews.co.kr",
-      "published_at": "2026-06-29T07:00:00+00:00",
-      "content_fetched_at": "2026-12-05T13:10:42.347289+00:00"
-    },
-    {
       "id": "740ba10a766607b5",
       "category": "industry",
       "title": "[창간 24주년 기획②] 금융의 한 축으로… 보험산업 24년의 변화 - 한국보험신문",
@@ -1583,19 +1523,34 @@
       "content_fetched_at": "2026-12-05T13:10:43.978577+00:00"
     },
     {
-      "id": "cc790ed6ddb50cf1",
-      "category": "medical",
-      "title": "[병원계 소식] 6월 23일 - 의사신문",
-      "summary": "[병원계 소식] 6월 23일 의사신문",
-      "content": "■가톨릭대 2026년도 성의교정 교수업적평가 포상식 개최\n가톨릭대학교(총장 최준규 신부)는 지난 6월22일 가톨릭대 성의회관 708호에서 ‘2026년도 가톨릭대 성의교정 교수업적평가 포상식’을 개최했다.\n이날 포상식에는 최준규 가톨릭대 총장 신부, 김완욱 가톨릭대 연구처장과 포상 대상 교원 등 총 21명이 참석했다.\n가톨릭대 성의교정 교수업적평가 포상제도는 교원 평가의 객관성과 체계성을 높이면서 의과대학·간호대학, 산하 병원 교원의 다양한 업적 활동을 고취시키고, 노고를 격려하기 위해 2024년 처음 도입됐다.\n포상은 교수업적평가 대상 교원 중 전년도 평가 결과 총점이 가장 높은 1명에게 최우수상을 수여하며, 의과대학(기초의학교실) 및 간호대학, 산하 8개 병원별 내과계, 외과계 교수 중 각 1명에게 우수상을 수여한다.\n2026년도 교수업적평가 포상에서는 2025년도 평가 결과 총점 1위를 달성한 서울성모병원 병리과 이성학 교수가 최우수상을 수상했다.\n우수상은 △김인범 의과대학(기초의학교실) 해부학교실 교수 △이예림 간호대학 가족건강간호학과 부교수 △주지현 서울성모병원 류마티스내과 교수(내과계), 인용 정형외과 교수(외과계) △권혁상 여의도성모병원 내분비내과 교수(내과계), 황호식 안과 교수(외과계) △이해국 의정부성모병원 정신건강의학과 교수(내과계), 신혜영 안과 부교수(외과계) △임상현 부천성모병원 순환기내과 교수(내과계), 이중호 성형외과 교수(외과계) △박민현 은평성모병원 정신건강의학과 교수(내과계), 홍재택 신경외과 교수(외과계) △이순규 인천성모병원 소화기내과 부교수(내과계), 이준용 성형외과 교수(외과계) △윤재승 성빈센트병원 내분비내과 교수(내과계), 양승호 신경외과 교수(외과계, 現 서울성모병원) △홍유아 대전성모병원 신장내과 교수(내과계), 이홍재 신경외과 부교수(외과계) 등 총 18명이 수상했다.\n최준규 가톨릭대 총장은 \"서로 다른 환경 속에서도 연구의 꾸준함을 지킨다는 것은 연구자로서의 책무를 얼마나 깊이 품고 계신지를 가장 분명하게 보여주는 증거라고 믿는다”며 “성과가 더욱 큰 발전으로 이어질 수 있도록 든든한 기반을 마련하는 데 힘쓰겠다”고 수상자들을 격려했다.\n■고려대 안암병원, MicroPort Scientific Corporation과 업무협약 체결\n고려대학교 안암병원(원장 한승범)이 MicroPort Scientific Corporation과 지난 6월17일 로봇수술 분야의 발전을 위한 업무협약을 체결했다.\n이날 협약식에는 MicroPort Scientific Corporation의 Greg Holman CCO와 황성현 북아시아 대표, 손명국 상무, Toumai 한국 공식 파트너사 이상돈 리드헬스케어 대표와 한승범 고려대 안암병원장, 이성우 진료부원장, 강석호 기획실장, 강성구 로봇수술센터장이 참석했다.\n이번 협약을 통해 양 기관은 Toumai 로봇 수술 시스템을 활용한 새로운 술기 및 치료법 개발, 로봇수술 및 원격수술 기술 고도화를 위한 기술 협력, 교육 프로그램 개발 및 훈련센터 운영 등 로봇수술 분",
+      "id": "beb5a502c17cab06",
+      "category": "industry",
+      "title": "태국 의료비 급등, 보험업계 부담 가중 - 한국보험신문",
+      "summary": "태국 의료비 급등, 보험업계 부담 가중 한국보험신문",
+      "content": "태국에서 의료 인플레이션이 10%를 넘어서면서 건강보험 시장의 지속가능성에 대한 우려가 커지고 있다. 의료비 상승률이 전체 물가상승률을 크게 웃돌면서 가계 부담뿐 아니라 보험사의 손해율 관리와 보험료 조정 압력도 확대되는 분위기다.\n의료비 상승은 가계의 의료비 부담과 장기 건강관리 계획에 직접적인 영향을 줄 수 있다. 특히 공공부문과 공무원 의료비 지출 수요까지 늘어날 가능성이 제기되면서 향후 의료예산 배분에도 부담 요인으로 작용할 수 있다는 분석이 나온다.\n태국 보험업계 관계자는 “의료비가 오르고 보험금 청구가 늘어나면 보험사의 손해율이 상승할 수밖에 없다”며 “이는 건강보험 상품의 보험료 인상 압력으로 이어질 수 있다”고 말했다.\n태국 보험위원회(Office of Insurance Commission, OIC)와 보험업계는 건강보험의 지속가능성과 소비자 부담 완화 사이에서 균형을 찾는 데 주력하고 있다. 태국생명보험협회도 공공·민간 부문 간 협력을 강화하며 의료비 상승에 대응 방안을 논의 중이다.\n과도한 의료비 지출을 억제하기 위한 제도적 조치도 시행되고 있다. OIC는 보험금 청구가 비정상적으로 높은 가입자를 대상으로 일정 기준을 초과하는 의료비 일부를 본인이 부담하도록 하는 공동부담 지침을 도입했다.\n업계는 이 조치가 불필요한 의료서비스 이용을 줄이고 보험금 지급 부담을 관리하기 위한 취지라고 설명했다. 태국 보험업계는 의료 인플레이션이 단순한 비용 상승을 넘어 건강보험 시장의 구조적 리스크로 확대될 가능성에 주목하고 있다.\n፠ 본 기사는 한국보험신문과 Asia Insurance Review(AIR)의 전략적 제휴에 따라 AIR의 보도 내용을 요약 정리한 것입니다.\n[AIR-한국보험신문 제휴] 정리=조이린 기자\n대한민국 보험과 은행, 금융을 읽는 [한국보험신문]",
       "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTDNnVlhJdFhmNkVUZ1RoNXJ5YW1LdXFKeFdxWHpSNUpwOUpsRm5rREFUU1c4SnNMejg2U0piNGN0eUJYMjhfQXlBNzBxUEtxeWhlNUh4Z1liam9JUEI0MUhTOW1sc2JBSndKN2E1Yw?oc=5",
-      "url": "http://www.doctorstimes.com/news/articleView.html?idxno=238700",
-      "publisher_url": "http://www.doctorstimes.com/news/articleView.html?idxno=238700",
-      "source": "의사신문",
-      "domain": "doctorstimes.com",
-      "published_at": "2026-06-23T07:00:00+00:00",
-      "content_fetched_at": "2026-12-08T13:29:04.633118+00:00"
+      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LZlNJRkJtRjdndDZIX0JZbVlQTkREaFUzSE5CVHNYdnZVVHduVWxuc2xXUkhhU2lndTRBUjdFbnFMTXF3SzQyWXJSZGxUSWN3S2dPZjQxWDBjVjBxZ0hRNFVUeDVyX0ZoOHhJ0gFvQVVfeXFMTnRnbXRQeHQyREQ1N1JfNW9KT2NITXRJdklsenBxT1VFLVZ6Q21oRlRGdHJGQ3dHY05VYUFiOFp2UTdNS0xFVUZ0N0xTOExRT3VFR1ZDMVlhQldURlE0U3hXUWhlME5rbkswejllY3pB?oc=5",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=91460",
+      "publisher_url": "https://www.insnews.co.kr/news/articleView.html?idxno=91460",
+      "source": "한국보험신문",
+      "domain": "insnews.co.kr",
+      "published_at": "2026-06-29T07:00:00+00:00",
+      "content_fetched_at": "2026-12-05T13:10:42.347289+00:00"
+    },
+    {
+      "id": "4b0cfc3c5efe0417",
+      "category": "industry",
+      "title": "자동차보험 손해율 \"하반기 전망도 부정적\"...올해 적자 규모 1조원 육박할 듯 - 녹색경제신문",
+      "summary": "자동차보험 손해율 \"하반기 전망도 부정적\"...올해 적자 규모 1조원 육박할 듯 녹색경제신문",
+      "content": "- 올해 1%대 보험료 인상에도 효과 제한...비용원가 상승, 5부제 할인특약 도입\n- 자동차보험 적자구조 고착화 우려...작년 7천억 원대 적자 넘어설듯\n[녹색경제신문 = 윤덕제 기자]자동차보험 손해율 악화가 이어지면서 올해 적자 규모가 1조원 안 팎으로 늘어날 수 있다는 우려가 나오고 있다. 올 초 소폭의 보험료 인상에도 불구하고 손해율은 여전히 손익분기점을 웃돌고 있는 가운데 5부제 할인 특약 도입, '8주룰' 시행 연기 등으로 단기간 수익성 회복은 쉽지 않다는 전망이 지배적이다.\n25일 손해보험업계에 따르면 국내 자동차보험 시장의 85% 가량을 점유하고 있는 대형 4개사(삼성화재·현대해상·DB손해보험·KB손해보험)의 올해 5월 자동차보험 누적 손해율(단순 평균)은 84.7%로 전년 동기 대비 1.9%p 상승했다. 개별회사별로는 DB손해보험이 84.9%로 가장 높았으며 KB손해보험(84.8%), 삼성화재(84.7%), 현대해상(84.2%) 순으로 집계됐다.\n자동차보험 손해율은 받은 보험료 대비 지급한 보험금의 비율이다. 손해율이 높을수록 보험료 대비 지급액이 커져 손실 구간에 진입할 가능성 커진다. 통상 업계에서는 자동차보험 운영에 필요한 사업비를 감안할 경우 손해율 80%를 손익분기점으로 본다.\n손해보험업계는 지난해 자동차보험 손해율이 크게 악화되면서 보험영업에서 큰 폭의 적자를 기록했다. 이에 따라 올해 초 1.3%~1.4% 수준의 자동차보험료 인상을 단행했지만 부품 가격과 공임비 인상 등 원가 상승 요인을 상쇄하기 어렵다는 분석이 나온다.\n여기에 더해 중동전쟁 여파로 고유가가 지속되면서 차량 5부제 시행과 함께 보험료 2%를 환급하는 특약 신설 역시 손해율 상승 요인으로 꼽힌다.\n이에 따라 올해 자동차보험 적자 규모가 1조원에 육박할 수 있다는 우려가 커지고 있다. 손보사들은 지난해 자동차보험에서 7080억에 달하는 손실을 기록한 가운데 5부제 할인 특약까지 도입했기 때문이다.\n금융감독원에 따르면 지난해 자동차보험 손해율은 전년 대비 3.7%p 상승한 87.5%였으며, 자동차보험 보험손익은 전년 보다 6983억원 감소한 △7080억원의 적자를 기록한 바 있다.\n아울러 하반기 손해율 반전을 기대하기는 더욱 어렵다는 분위기다. 대형 손보사 한 관계자는 \"통상 자동차보험 손해율은 여름철 집중 호우 등의 계절적 요인으로 하반기에 더욱 악화되는 경향이 있다\"며 \"여러 손해율 악재가 쌓이면서 누적 손해율이 지속적으로 손익분기점을 웃돌고 있어 하반기 손해율 추가 상승도 피할 수 없다는 우려가 커지고 있는 상황\"이라고 말했다.\n윤덕제 기자 financial@greened.kr",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZdjBMeXl5dFNXaE9oeGZsN3Z4QXJJTGp0TEJRRG1RbE1ZcUxvWEFzVjdhbEdFdUNOdlNzT3JqNk1FcjRlY0MySUw2dUNSVXY2RTh5eUZSWWRFaWFKNkl3WTh2YjdGUkxS?oc=5",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=343424",
+      "publisher_url": "https://www.greened.kr/news/articleView.html?idxno=343424",
+      "source": "녹색경제신문",
+      "domain": "greened.kr",
+      "published_at": "2026-06-26T07:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:46.778960+00:00"
     },
     {
       "id": "106cb755b8135683",
@@ -1673,6 +1628,21 @@
       "content_fetched_at": "2026-12-04T19:16:13.342271+00:00"
     },
     {
+      "id": "2acefac29d4cd123",
+      "category": "industry",
+      "title": "손보사 '입찰 담합' 의혹, 재점화된 보험업계 카르텔 - www.ebn.co.kr",
+      "summary": "손보사 '입찰 담합' 의혹, 재점화된 보험업계 카르텔 www.ebn.co.kr",
+      "content": "공정거래위원회가 국내 주요 손해보험사 8곳을 대상으로 전격적인 현장 조사에 착수했다. 이번 조사의 핵심은 이들 보험사가 기업을 대상으로 하는 '단체 상해보험' 입찰 과정에서 부당한 공동행위, 즉 담합을 저질렀는지 여부를 가리는 것이다.\n국내 보험 산업의 주류를 형성하는 대형사들이 대거 조사 대상에 오르면서 담합에 대한 우려의 목소리가 거세다.\n소비자들은 매달 꼬박꼬박 보험료를 납부하며 신뢰를 보였지만 정작 이들은 시장의 공정한 경쟁을 저해하는 '짬짜미'로 이익을 챙기려 했다는 의혹을 받고 있기 때문이다. 이번 사태를 계기로 왜 보험사들이 반복적으로 담합의 유혹에 빠지는지를 살펴본다.\n◆보험업계 낙찰가 담합이라는 고질적 관행 지속\n27일 보험업계에 따르면 공정위는 최근 삼성화재, 메리츠화재, DB손해보험, KB손해보험, 한화손해보험, NH농협손해보험, 흥국화재, 현대해상 등 국내 주요 손해보험사 8곳을 대상으로 전격적인 현장 조사에 착수했다.\n공정위가 주목하는 것은 '독점규제 및 공정거래에 관한 법률(공정거래법)' 제40조 제1항 제8호 위반 혐의다. 기업들이 대규모 단체 상해보험을 입찰에 부칠 때, 보험사들끼리 미리 '낙찰자'와 '낙찰 가격'을 정해두는 행위를 금지하는 조항이다.\n이재명 정부도 기업의 담합을 중대 해결 과제로 지목했다. 이재명 대통령은 기업의 담합 행위를 \"국민 경제 발전을 방해하는 암적 존재\"이자 \"국민을 상대로 한 중대 범죄\"로 규정하며 강력한 무관용 원칙과 처벌 강화를 주문하고 있다.\n이번 담합의 시작은 높은 손해율에서 기인한 것으로 해석된다. 단체 상해보험의 경우 손해율이 높은 영역이라 보험사로선 가격을 사전 합의하게 될 개연성이 높다는 점이다.\n단체의 구성원들의 병원 이용이 많아 보험금 지출(실손 청구)이 매우 크기 때문에, 손해율이 손익분기점(약 80%)을 훌쩍 넘겨 100% 안팎(받은 보험료를 전부 보험금으로 지급하는 수준)을 기록하는 경우가 많다는 게 보험사의 지적이다.\n낮은 수익성에도 보험사들이 단체 상해보험 사업에 뛰어드는 이유는 시장 외형 확대를 위해서다. 보험사 경영 평가나 시장 점유율(M/S) 싸움에서 단체보험은 대규모의 보험료 매출(원수보험료)을 단번에 올릴 수 있는 가장 좋은 수단이다.\n또 단체보험을 통해 특정 대기업이나 공공기관과 거래를 트게 되면, 마진이 훨씬 많이 남는 기업 배상책임보험(PL보험), 화재보험, 퇴직연금 등의 대형 계약을 추가로 따내기가 수월해진다고 보험업계는 전했다.\n◆보험업계 담합의 역사…반복되는 '그때 그 시절'\n손해율이 높은 영역임을 고려해도 보험사의 담합은 어제오늘의 일이 아니란 점이 사태의 심각성이 크다는 점을 일깨운다.\n시장의 비판자들은 보험 산업의 특성상 상품의 구조가 복잡하고 정보 비대칭성이 심해, 내부적으로 담합이 일어나더라도 외부에서 이를 포착하기 어렵다는 점을 꼬집는다.\n앞서 2008년 지자체 교육청 단체보험 담합 사건이 있었다. 당시 생명보험사 3곳과 손해보험사 5곳이 전국 16개 시·도 지방교육청의 단체보험 입찰을 진행하면서, 지역별로 나눠 먹기를 한",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XQnVNX19pQ1hLa3lwSGxGYjJMeE9Wc2gxdmNSWkREWFEyREdpQ2VKSm9KVG9Nd0ozUExxb2NIeXpMQi00Zkk5OFdHTU1sd0wtdm1DRGlvZDY4ZWJldHlWc2d4U1paODZQ?oc=5",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1710250",
+      "publisher_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1710250",
+      "source": "www.ebn.co.kr",
+      "domain": "ebn.co.kr",
+      "published_at": "2026-05-27T07:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:49.097806+00:00"
+    },
+    {
       "id": "3380c4ba065c7d89",
       "category": "industry",
       "title": "자동차보험, 적자구조 고착화 우려 '증폭'...\"보험료 인상에도 손해율 개선 더뎌\" - 녹색경제신문",
@@ -1718,21 +1688,6 @@
       "content_fetched_at": "2026-12-06T01:19:28.489984+00:00"
     },
     {
-      "id": "3beb1eded39cd0df",
-      "category": "industry",
-      "title": "보험영업 수익 감소… 투자손익 의존도는 ‘심화’ - 한국보험신문",
-      "summary": "보험영업 수익 감소… 투자손익 의존도는 ‘심화’ 한국보험신문",
-      "content": "국내 보험산업에서 보험영업 수익성이 둔화되면서 투자손익이 전체 실적에서 차지하는 비중이 확대되는 흐름이다. 손해율 상승 등으로 보험 본연의 영업 이익이 감소하는 가운데, 자산운용 부문에서 거둔 투자 성과가 이를 보완하는 양상이다.\n■ 손해율 상승, 보험영업 수익성 ‘압박’\n보험업계에 따르면 지난해 국내 손해보험사 30곳의 보험손익은 5조6277억원으로 전년 대비 2조6741억원(32.2%) 감소했다. 이자·배당 수익 증가에 힘입어 투자손익은 4조4482억원으로 1조1672억원(35.6%) 늘며 본업 부진을 일부 상쇄했다.\n생명보험사 22곳도 보험손익이 3조9118억원으로 3527억원(8.3%) 줄었다. 투자손익도 보험금융비용 확대 영향으로 2조8900억원으로 1255억원(4.2%) 감소했지만, 보험손익보다 낙폭이 작아 전체 이익에서 차지하는 비중은 상대적으로 확대됐다.\n보험영업 수익성 둔화의 주요 원인으로 손해율 상승이 꼽힌다. 2025년 자동차보험 손해율은 87.5%로 전년 대비 3.7%포인트(p) 상승했으며, 사업비율을 포함한 합산비율은 103.7%로 손익분기점을 상회했다. 장기보험 부문에서도 손해율 악화가 이어지면서 수입보험료 증가에도 불구하고 이익 감소 추세가 지속되고 있다.\n■ 본업 수익성 둔화에 커지는 ‘자산운용’ 존재감\n보험업계는 자산·부채종합관리(ALM)와 자본규제 등 구조적 제약 속에서 자산운용이 이뤄지고 있다.\n노건엽 보험연구원 금융제도연구실 실장은 지난해 12월 ‘보험업권 생산적 금융 활성화 세미나’에서 “보험산업의 운용자산 규모는 1145조원에 달하지만 자본규제와 ALM 등 제약이 존재한다”고 지적했다.\n이 같은 구조적 제약 속에서도 보험영업 수익성 둔화가 이어지면서, 전체 이익에서 투자손익이 차지하는 비중은 점차 커지고 있다. 금융감독원의 ‘2025년 보험회사 경영실적’에 따르면 생명보험사는 손실계약 증가와 예실차 손실, 손해보험사는 손해율 상승으로 본업 이익이 악화됐다. 보험계약서비스마진(CSM) 등 이익 완충 요인에도 수익성 회복이 쉽지 않으면서, 투자손익 의존도가 점차 확대되고 있다.\n■ 금융시장 변수 노출 “전통적 수익모델 한계”\n투자이익 비중 확대는 수익 다변화 측면이 있으나, 금융시장 환경 변화에 대한 민감도를 높이는 요인으로도 작용한다.\n기준금리는 동결 기조가 이어지는 가운데, 중동 지역 정세 불안 등으로 대외 불확실성도 지속되고 있다. 이 같은 환경에서는 금리 및 환율 변동에 따라 보유 자산의 평가손익이 영향을 받을 수 있다. 금융감독원도 보험회사 경영실적 발표에서 “금리 및 환율의 변동성이 커져 잠재리스크가 현실화될 우려가 있다”며 ALM 관리 강화와 대체투자 리스크 관리를 당부했다.\n본업 수익성이 약해지는 상황에서 투자손익마저 시장 변수에 흔들릴 경우 수익구조 전반이 불안정해질 수 있다. 이병래 손해보험협회 회장도 신년사에서 “전통적 수익 모델만으로 보험업의 성장을 담보하기 어렵다”며 새로운 성장동력 확보가 절실하다고 강조한 바 있다.\n보험영업 수익성이 구조적으로 약해지는 가운데 투자손익 의존도가",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95M3NvY0M4XzY2alZ4VW95dURkb2I2UmF3bV9Fdkd0VGNmdjdmaU0zNjJDR2x4MmFnMUVaTU5wYlpvRktjUUtZcEpXVE1HOGdac2ZxUm9iUGJoOG9XWWFJV05SRUpvVUZUM1Vz0gFvQVVfeXFMTVVFVFFCcTYzLUV1VkZPc2pYbTZmNThxM2N2V1FkakRCY2FyNFlwcDR3TjhwYlRWMk5wblJ0MTlHVEFkcTE1NDFtV2VwOUh6bmdZZHRGTGVabW9vaHRpTllCbzgzYjZpM0pLcWdKZDRj?oc=5",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=90633",
-      "publisher_url": "https://www.insnews.co.kr/news/articleView.html?idxno=90633",
-      "source": "한국보험신문",
-      "domain": "insnews.co.kr",
-      "published_at": "2026-05-11T07:00:00+00:00",
-      "content_fetched_at": "2026-12-05T13:10:56.132874+00:00"
-    },
-    {
       "id": "2a4113868ffda1f9",
       "category": "product",
       "title": "‘배달용 전기 이륜차’ 공제보험료 할인율 1%에서 17.5%로 확대 - 한국보험신문",
@@ -1776,6 +1731,21 @@
       "domain": "hankookilbo.com",
       "published_at": "2026-05-07T07:00:00+00:00",
       "content_fetched_at": "2026-12-02T20:01:11.973815+00:00"
+    },
+    {
+      "id": "6e2ef7f3e9249ee1",
+      "category": "claim",
+      "title": "실손보험 분쟁 줄인다…보험금 청구 급증 항목 3개월마다 공개 - 산경투데이",
+      "summary": "실손보험 분쟁 줄인다…보험금 청구 급증 항목 3개월마다 공개 산경투데이",
+      "content": "금감원 시행세칙 개정…보상 기준 변경 때 소비자 안내 의무화\n[산경투데이 = 박태진 기자]\n실손보험을 둘러싼 소비자 분쟁을 줄이기 위해 보험사들의 정보 공개 의무가 강화된다.\n앞으로 보험사들은 분쟁이 잦거나 보험금 청구가 빠르게 늘어나는 치료 항목을 정기적으로 분석해 소비자에게 안내해야 한다.\n7일 금융당국에 따르면 금융감독원은 최근 이 같은 내용을 담은 보험업감독업무시행세칙 개정안을 공시했다. 이번 조치는 5세대 실손보험 출시 이후 예상되는 민원 증가를 줄이고, 소비자가 보험금 지급 기준 변화를 사전에 알 수 있도록 하기 위한 제도 개선이다.\n개정안에 따라 보험사는 실손보험과 관련해 치료 항목별 보험금 청구 추이와 분쟁 발생 원인을 3개월마다 점검해야 한다.\n특정 질병이나 치료에서 보험금 청구가 늘어나는지, 일부 의료기관이나 보험대리점 관련 계약에서 청구가 집중되는지도 분석 대상에 포함된다.\n분석 결과는 보험 가입, 보험료 갱신, 보험금 청구 단계에서 소비자에게 안내하거나 보험사 홈페이지에 게시해야 한다. 보험금 심사 절차와 과잉 진료 피해 사례, 유의 사항도 함께 제공해야 한다.\n기존에는 보험사가 보험금 지급 원인별 증가 추이와 보험료 인상 요인 등을 자체적으로 분석했지만, 이를 소비자에게 알릴 의무는 없었다.\n금융당국은 이번 개정을 통해 보험금 지급 기준에 대한 정보 비대칭을 줄이고 불필요한 민원을 사전에 차단한다는 방침이다.\n대법원 판결이나 분쟁조정 결정 등으로 보상 여부나 내부 지급심사 기준이 달라질 경우에도 소비자 안내가 의무화된다. 백내장 수술처럼 판결 이후에도 보상 범위를 둘러싼 갈등이 이어진 사례를 줄이기 위한 조치로 풀이된다.\n백내장 수술은 실손보험 대표 분쟁 항목으로 꼽힌다.\n과잉 수술과 비급여 진료비 논란이 커지면서 대법원 판결을 통해 보상 기준이 강화됐지만, 일부 소비자는 변경된 기준을 충분히 안내받지 못했다며 민원을 제기해왔다.\n금융위원회와 금감원은 우선 실손보험에 안내 의무를 적용한 뒤 정액보험 등 다른 보험상품으로도 확대하는 방안을 검토할 계획이다.\n금융당국은 조만간 보험사들을 대상으로 행정지도를 실시해 개정 내용을 안내할 예정이다.\n금융당국 관계자는 “반복적으로 민원이 발생하는 항목은 보험사가 사전에 분석하고 소비자에게 설명하도록 할 필요가 있다”며 “보상 기준 변경 사항을 투명하게 안내해 소비자의 예측 가능성을 높이려는 취지”라고 말했다.",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FTk8xYjNwbDFtcVgyeVZwU1IyTEpWMWNOemQ5UEgwVnBEQnlQTnZia1U1TEtSSW1DbWJlemNTdmxVb1Rxa3BseHhCdmNFUzY0M1dUUWVmcGpVbkpicFNGejhhV25yRlF0SmtCRDM1ekXSAXRBVV95cUxNNGd0V0pSQ1d1NEcwN2NwUk1jV2F0NU1fejVKYUhMbDh1TDhKb1IyMmZZblNtU2Y4ZUotdFpEVmlsODFFQW5JQTNFYTI1ZDZkdFdWMFBOWHdHNm1ZcXQ0bzl2U29HdGk4RkNRbkdPTU52ZmFZdA?oc=5",
+      "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=60580",
+      "publisher_url": "https://www.sankyungtoday.com/news/articleView.html?idxno=60580",
+      "source": "산경투데이",
+      "domain": "sankyungtoday.com",
+      "published_at": "2026-05-07T07:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:51.170740+00:00"
     },
     {
       "id": "561700eb3c21c569",
@@ -2033,6 +2003,21 @@
       "content_fetched_at": "2026-12-07T13:28:49.619739+00:00"
     },
     {
+      "id": "5f1e6696eeadba1e",
+      "category": "medical",
+      "title": "폐암·두경부암 세계적 권위자 안명주 교수, 한양대병원서 진료 시작 … 삼성서울병원서 정년 후 모교서 청진기 - 헬스오",
+      "summary": "폐암·두경부암 세계적 권위자 안명주 교수, 한양대병원서 진료 시작 … 삼성서울병원서 정년 후 모교서 청진기 헬스오",
+      "content": "폐암·두경부암 치료 분야 연구자로 알려진 안명주 교수가 3월부터 한양대병원 혈액종양내과 교수로 진료를 시작했다. 주요 진료 및 연구 분야는 폐암과 두경부암을 비롯해 면역항암치료, 표적치료제 기반 항암치료, 신약 임상시험, 중개연구다.\n안 교수는 폐암 치료 연구를 중심으로 표적치료제와 면역항암제 기반 신약 임상시험을 주도해 온 종양내과 전문의로, 폐암 치료 효과를 예측하는 바이오마커 개발과 이를 임상에 적용하는 중개연구 분야에서 성과를 내왔다.\n소세포폐암 환자를 대상으로 한 면역치료제 연구 결과를 세계적 의학 학술지 ‘뉴잉글랜드저널오브메디슨(NEJM)’에 발표했으며, EGFR 변이가 있는 비소세포폐암 환자 치료 관련 임상연구에도 참여해 폐암 치료 전략 발전에 기여했다. 이 같은 연구 성과로 2023년부터 ‘세계에서 가장 영향력 있는 연구자(Highly Cited Researcher, HCR)’ 명단에 매년 이름을 올렸으며, 임상의학 분야 상인 아산의학상을 수상했다.\n안 교수는 한양대 의과대학을 졸업하고 동 대학원에서 석사와 박사 학위를 받았으며 삼성서울병원 혈액종양내과 교수로 재직하며 폐암 분과장 등을 맡았다. 대한내과종양학회 회장과 대한폐암학회 이사장을 역임했고, 세계폐암연구협회(IASLC) 학회지 ‘Journal of Thoracic Oncology’ 편집위원으로 활동하고 있다.\n또한 올해 국내에서 열리는 세계폐암학회(World Conference on Lung Cancer) 조직위원장을 맡아 국제 연구 협력에도 참여하고 있다. 안명주 교수는 “정밀의학 기반 치료와 신약 임상연구를 통해 난치성 암 환자 치료 성과를 높이는 데 힘쓰겠다”고 말했다.\n한림대성심병원이 3월 1일부터 신임 교원 13명을 초빙해 감염내과, 척추센터, 외과, 호흡기내과, 가정의학과 등 주요 진료과의 전문성을 강화했다. 병원은 이를 통해 중증·만성 질환 중심의 통합 진료 체계를 확대할 계획이다.\n감염내과에는 서울대 의대를 졸업하고 서울아산병원 감염내과 교수와 항생제내성연구소장을 지낸 김양수 교수가 합류했다. MRSA 균혈증과 항생제 내성 연구 분야에서 SCI급 논문을 다수 발표했으며 국민훈장 석류장을 수훈한 감염질환 전문가로, 중증 감염질환과 항생제 내성 관리 진료를 강화할 예정이다.\n척추센터에는 최소침습 척추 수술을 전문으로 하는 장석인 교수와 척추 질환 수술·비수술 치료를 담당하는 문봉수 교수가 합류했다. 장 교수는 요추·경추 퇴행성 질환과 척추 내시경 수술을 중심으로 기능 보존 치료를 시행하며, 문 교수는 척추관협착증, 추간판 탈출증, 척추 골절, 경추척수증 등 퇴행성 척추 질환 진료를 맡는다.\n외과에는 장기이식과 대동맥·말초혈관 분야를 전공한 임성준 교수가 합류했다. 흉부외과 교차 수련을 이수해 이식과 혈관, 흉부 영역을 아우르는 복합 혈관질환 진료를 수행하며, 국내 다섯 번째로 로봇 신장이식을 시행하는 등 고난도 신장이식 수술 경험을 갖고 있다.\n호흡기내과에는 중환자 진료와 호흡기 중재술을 담당하는 이규진 교수와 기도질환을 전공한 김나영 교수가 합류했다. ",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVMWJQWVVyQ0Z0MjI4N2RyRk1tc0RhUVpFUUhEZEluR1dMem84WTlRd1BnQy1LS1VIWi1YTFRyMC1rSVBxQW9mVTdUU3MwdElEOXJmMFNpVF9aeXNXUjEw?oc=5",
+      "url": "https://www.healtho.co.kr/news/view.php?idx=149473",
+      "publisher_url": "https://www.healtho.co.kr/news/view.php?idx=149473",
+      "source": "헬스오",
+      "domain": "healtho.co.kr",
+      "published_at": "2026-03-12T07:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:54.705622+00:00"
+    },
+    {
       "id": "85cafdfc9aa0179f",
       "category": "general",
       "title": "한국의학연구소 이광엽 전무, 한국건강검진기관협의회 제3대 회장 위촉 - 메디포뉴스",
@@ -2046,6 +2031,21 @@
       "domain": "medifonews.com",
       "published_at": "2026-03-06T08:00:00+00:00",
       "content_fetched_at": "2026-12-07T13:28:51.371529+00:00"
+    },
+    {
+      "id": "5f23f6c33fb6ae74",
+      "category": "general",
+      "title": "산부인과 생존 전략‥초저출산 속 '여성 생애의학' 전환이 열쇠 - 메디파나뉴스",
+      "summary": "산부인과 생존 전략‥초저출산 속 '여성 생애의학' 전환이 열쇠 메디파나뉴스",
+      "content": "[메디파나뉴스 = 박으뜸 기자] 국내 산부인과 의료 환경은 초저출산의 충격으로 분만 수요가 급감하면서 수익 구조가 무너지고, 지역의 분만 인프라까지 빠르게 약화되는 구조적 위기에 놓여 있다. 의료 수가의 불균형, 고위험 진료가 불러오는 법적 부담, 전문 인력 수급의 불안정이 겹치면서 산부인과는 지속 가능성 자체를 위협받는 상황에 이르렀다.\n이런 가운데 정부가 2025~2026년 산부인과와 필수의료 전반에 대한 대규모 정책 개입을 예고하면서, 산업은 분만 중심의 기존 틀을 넘어 가임력·난임·갱년기·부인과 질환 등 '여성 생애 주기 전반'으로 확장하는 생존 전략을 요구받고 있다.\n결국 변화하는 정책 환경을 어떻게 읽고 병원 경영에 반영하느냐가 앞으로의 개원가와 중소병원의 생존을 가를 핵심 변수로 떠오르고 있다.\n변화가 예상되는 분야는 산부인과의 진료 영역이다. 가임력 보존과 난임 지원의 확대는 '분만' 중심 구조에서 '가임기 전체 건강 관리'로 확장할 수 있는 제도적 발판을 제공한다.\n2026년 정책 로드맵에 따르면 필수 가임력 검사 지원 대상은 2025년 12월 기준 약 20.1만명에서 올해 35.9만명(최대 3회 지원)까지 대폭 확대된다. 대상은 20세부터 49세까지의 가임기 남녀이며, 여성은 난소 기능 검사와 부인과 초음파 비용을 최대 13만원까지, 남성은 정액 검사 비용을 최대 5만원까지 지원받는다.\n대한산부인과의사회 김재연 회장은 \"이러한 정책은 잠재적 환자군을 병원으로 유입시키는 강력한 마케팅 모멘텀이 될 수 있다\"고 평가했다.\n정책적 변화는 국회에서도 이어진다. 더불어민주당 윤준병 의원은 지난해 여성의 생애주기별 건강 관리 중심의 진료과를 강화한다는 취지에서 '산부인과' 명칭을 '여성건강의학과'로 변경하는 의료법 일부개정안을 발의했다. 이는 임신과 출산에 국한된 기존 이미지를 벗기고, 여성의 전 생애 주기 건강을 책임지는 전문과로서의 역할을 명확히 하려는 시도다.\n김 회장은 \"이러한 명칭 변경은 미혼 여성과 청소년 환자들이 심리적 장벽 없이 병원을 방문할 수 있도록 유도함으로써, 환자 저변을 확대하는 데 결정적인 역할을 할 것으로 기대된다\"고 말했다.\n명칭 변경이 현실화되면 병원 브랜딩 역시 '분만 센터' 중심 구조에서 '여성 생애 주기별 웰니스 센터'로 재편할 수 있다는 전망도 제기된다.\n청소년기와 가임기에는 초경 관리, 생리 불순 치료, 피임 상담, 자궁경부암 예방 접종을 강화하고, 임신·출산기에는 고위험 임신 관리와 연계된 정밀 초음파 및 태아 건강 검진을 전문화할 수 있다. 갱년기와 폐경기에는 호르몬 대체 요법, 골다공증 관리, 갱년기 우울증 대응 등 삶의 질 중심 프로그램을 확대하고, 부인과 질환 분야에서는 요실금 치료, 종양 검진, 여성 성형 등으로 수익 구조를 다변화하는 방식이다.\n김 회장은 \"이러한 포괄적 진료 모델은 분만 건수 감소로 인한 매출 공백을 메우고, 지역 내 여성 환자들의 충성도를 높이는 핵심 생존 전략이 될 것\"이라고 말했다.\n또 다른 생존 전략으로는 난임 및 갱년기 센터의 운영이 제시된다. 분만 시",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01bWdwNTZ4azNIQnBBUmtBMktXUFJWRkpsN05STkluOGIzTXdzcG9MU3lMVVF5eF9jWU1zZEIyVTh3MnhhUEdUb0xmUFZaYXJWZ2tMeXhucEhEZ2xnSlhxLWZfblpiWDVnbWtj?oc=5",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=407532",
+      "publisher_url": "https://www.medipana.com/news/articleView.html?idxno=407532",
+      "source": "메디파나뉴스",
+      "domain": "medipana.com",
+      "published_at": "2026-02-28T08:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:56.815933+00:00"
     },
     {
       "id": "656bbd4d9d2c089c",
@@ -2153,21 +2153,6 @@
       "content_fetched_at": "2026-12-06T07:18:58.706123+00:00"
     },
     {
-      "id": "aafc6717b38cf460",
-      "category": "general",
-      "title": "[신년특집] 새해 정부 보건의료정책 방향은? - 의학신문",
-      "summary": "[신년특집] 새해 정부 보건의료정책 방향은? 의학신문",
-      "content": "[의학신문·일간보사]\n경제와 인구 빠른 성장 속에 전국민건강보험과 의료인들의 헌신을 바탕으로 대한민국 의료는 평균 수명, 암 생존율, 영아 사망률 등 여러 지표에서 세계적 수준의 높은 성과를 거두어 왔다. 그러나 그 이면에는 무한경쟁 각자도생의 무너진 의료전달체계, 보상체계의 왜곡과 불균형 등으로 인한 응급실 미수용으로 대표되는 전국적 필수의료 공백, 환자와 의료자원의 수도권 쏠림 심화와 지역 소멸 가속화에 따른 지역의료 붕괴, 원정진료 고착 등의 문제가 자리하고 있다. 이에 더해 의료수요가 급증할 초고령사회 전환에 따라 우리 의료의 지속가능성에 대한 우려도 커가고 있다.\n이에 정부는 모든 국민이 사는 곳과 관계없이 필요한 의료를 제때 받을 수 있고 의료체계의 장기 지속가능성을 확보할 수 있도록 의료체계의 구조적 문제를 근본적으로 개선하고 의료 공급체계의 공공성‧효율성을 높이며, 이를 뒷받침할 국가의 공적 책임과 투자를 강화하고자 한다.\n◇국립대병원 지역 필수의료 거점 육성= 고사 직전의 지역의료를 살리기 위해 국립대병원을 지역 필수의료의 거점으로 육성한다. 진료‧교육‧연구의 중추로서 지역 전체의 의료역량을 높이고, 중증‧응급 최종 치료 완결이 가능한 최고 수준의 병원으로 키운다. 24시간 응급·분만·소아 진료가 가능한 포괄 2차 종합병원을 전국 70개 모든 중 진료권에 확충‧육성하여 필수의료 서비스 대한 접근성을 높인다. 특히, 민간 공급이 어려운 의료수요 감소 지역 등에 대해서는 공공병원을 중심으로 포괄 2차 종합병원을 확충하여 지역의 의료 공백을 해소해 나갈 계획이다. 아울러 지속적‧포괄적 건강관리를 지원하는 한국형 주치의 모델 도입에도 시범사업 등을 통해 박차를 가할 계획이다.\n지역의료 기반 강화도 적극 추진한다. 지역의료 강화의 핵심인 의료인력 확보를 위해 정부는 계약형 지역필수의사제를 확대하고, 전문의 네트워크 및 파견‧순회‧원격협진 활성화, 시니어 의사 재취업 지원 등을 통해 ‘있는 인력’을 최대한 활용하는 방안을 모색한다. 중장기적으로는 지역의사제 도입과 공공의대 설립을 통해 지역‧공공의료 인재를 체계적으로 확보해 나갈 계획이다. 지역의료 생태계 활성화를 위한 재정지원도 확대한다. 지역수가 등 지역에 더 보상하는 건강보험 수가‧지불제를 확대하고, 지역 맞춤형 의료혁신 지원을 위해 2027년부터 1조원 규모의 ‘지역필수의료특별회계’ 신설한다.\n필수의료 공백 해소를 위한 노력도 강화된다. 중증‧필수의료에 대한 수가와 지불제도를 대폭 혁신하여 의료진의 헌신에만 기대지 않도록 위험하고 힘든 진료일수록 충분히 보상하고자 한다. 특히, 필수의료 기피, 응급실 미수용의 핵심 요인인 의료사고 사법 리스크는 공적 배상‧보상체계 확립, 사법적 보호 강화를 통해 최선을 다한 진료가 과도한 책임으로 돌아오지 않도록 의료분쟁조정법 개정 등 제도 개선을 신속히 추진할 계획이다.\n◇AI 활용 의료혁신 적극 추진= 지역‧필수‧공공의료 강화를 위해 AI 등을 활용한 의료혁신도 적극 추진할 계획이다. 정부는 AI 기본의료 전환이라는 목표 아래 공공병원 역",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Sb3kxLS1iVlVJMXIydEplM250YkRVU3lQZ0hyb0psRnhpQjg5TzNNUFM0d09DdmMyaE9qWTVQOVNwa1V1VkI1OGVGTFJ3MDBrWFRhZWdHU1lhaUdwZGpCUXdlRlRGd2FpLXc?oc=5",
-      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=2267197",
-      "publisher_url": "https://www.bosa.co.kr/news/articleView.html?idxno=2267197",
-      "source": "의학신문",
-      "domain": "bosa.co.kr",
-      "published_at": "2026-01-06T08:00:00+00:00",
-      "content_fetched_at": "2026-12-08T13:29:10.131327+00:00"
-    },
-    {
       "id": "4eee231de018e5a3",
       "category": "industry",
       "title": "자동차보험료 인상의 배경… 한국은 ‘완만한 조정’ - 한국보험신문",
@@ -2243,21 +2228,6 @@
       "content_fetched_at": "2026-12-08T07:28:09.557602+00:00"
     },
     {
-      "id": "05866e5800c38c7a",
-      "category": "industry",
-      "title": "[한국보험신문 선정 올해의 키워드⑨]＃시장트렌드 - 한국보험신문",
-      "summary": "[한국보험신문 선정 올해의 키워드⑨]＃시장트렌드 한국보험신문",
-      "content": "2025년은 새 정부 출범과 금융정책의 대전환이 맞물리며 보험과 은행을 포함한 금융 전반의 역할과 책임이 다시 규정된 한 해였다. 한국보험신문은 이러한 변화를 관통하는 10대 키워드를 선정해 두 차례에 걸쳐 소개한다.\n자본 건전성 규율 강화, 생산적 금융 확산, 소비자 보호 체계 고도화, 판매채널 재편, 실손보험 구조 조정 등 전통 과제와 함께, AI 기반 디지털 전환, 기후위기 대응, 초고령화 심화라는 새로운 위험요인이 시장의 질서를 다시 쓰기 시작했다. 2025년의 궤적을 정확히 읽는 일은 내년 금융지형의 주요 흐름과 방향을 가늠하는 출발점이 될 것이다.\n올해 보험시장 트렌드는 건강보험이었다. 새 보험회계 국제기준(IFRS17)과 지급여력제도(K-ICS·킥스) 체계에서는 장기적인 수익 예측이 가능하고 해지율이 낮은 상품이 재무 건전성 관리에 유리하다. 이에 보험사들은 계약서비스마진(CSM) 확보가 용이한 건강보험 판매에 주력하는 모습을 보였다.\n올해 출시된 건강보험 상품들은 실질적인 보장 범위를 확대하는 한편 보험료 부담을 완화해 소비자 접근성을 높인 것이 특징이다. 고객 맞춤형 설계가 가능하도록 보장 구조를 다양화하고 건강관리 서비스 등을 결합해 고객 편의성을 강화했다.\n생명보험업계는 기존 종신보험에서 전략을 바꿔 건강보험에 집중했다. 동양생명은 보험료 납입 부담을 낮춘 ‘갱신형 종합건강보험 2종’을 선보였고, 한화생명은 중증 심장·혈관 질환까지 보장 범위를 확대한 ‘뇌심H건강보험’을 출시했다. 삼성생명은 ‘웰에이징 건강보험’을 통해 노인성 질환의 사전 징후로 여겨지는 주요 질병을 특약으로 구성하며 보장 범위를 넓혔다.\n손해보험업계 역시 건강보험 라인업 강화에 나섰다. KB손해보험이 출시한 ‘KB 고당지 맞춤 간편건강보험’과 현대해상의 ‘내삶엔(3N) 맞춤간편건강보험’은 건강 상태에 따른 맞춤 보장과 합리적인 보험료를 제시했다. 삼성화재는 ‘보장 어카운트’를 출시해 중증질환 담보를 단순화하는 동시에 병원 방문이 어려운 고객을 위한 병원 동행 서비스를 결합해 차별화를 시도했다.\n이재명 대통령의 ‘동물병원 표준수가제’ 공약과 함께 국내 최초 펫보험 전문 보험사인 마이브라운이 출범하면서 펫보험도 다시 주목받았다. 마이브라운은 가입부터 보험금 청구까지 전 과정을 디지털화해 이용 편의성을 높였고, 합리적인 가격을 내세워 펫보험 진입장벽을 낮출 것이라는 기대를 모았다.\n한편 손해보험 시장은 자동차보험 손해율이 85%를 웃돌며 수익성 악화에 직면했다. 4년 연속 이어진 보험료 인하가 누적 손실로 이어졌다는 분석이다. 업계는 내년 보험료 인상이 불가피하다고 보면서도, 금융당국의 물가 관리 기조를 고려할 때 인상 폭은 제한적일 것으로 전망하고 있다.\n주옥진 기자\n대한민국 보험과 은행, 금융을 읽는 [한국보험신문]",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ubm1SdmU3bHBPcVRmYXlzVzlVYTBZOVBiZi1halNJMHNZMXpNVF9YSlVISzZhLUZQYzdaLWQxYldtcjNtWldzRkRGcDJZT3dsUXBBNGJNNGttbVpYT3NUcFJHc001cmhPcG1N0gFvQVVfeXFMTkJxbDBSWkc2S091R2kzZjRydlQxaUVCbmVtenI5WlJNOGVZSlFvTUlEdjN5dmowb1pYcUE4dUdoTVRIbFoxTWFpQVFSYVREVVVnVnhWZDdRcDZDazNYS3B3dnZOYVQ4OHlFSG5UQkhN?oc=5",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=87965",
-      "publisher_url": "https://www.insnews.co.kr/news/articleView.html?idxno=87965",
-      "source": "한국보험신문",
-      "domain": "insnews.co.kr",
-      "published_at": "2025-12-22T08:00:00+00:00",
-      "content_fetched_at": "2026-12-07T13:28:54.626499+00:00"
-    },
-    {
       "id": "b72f9fc2556b67c3",
       "category": "product",
       "title": "내년부터 보험상품 '추적·관찰' 가능해진다…금감원, 약관심사 개선 - 전자신문",
@@ -2301,6 +2271,21 @@
       "domain": "monews.co.kr",
       "published_at": "2025-11-26T08:00:00+00:00",
       "content_fetched_at": "2026-12-05T01:32:21.588357+00:00"
+    },
+    {
+      "id": "250a7dbf153b7547",
+      "category": "product",
+      "title": "우체국보험 신상품 2종 출시… “노후 준비와 첨단치료 부담 해소” - 한국보험신문",
+      "summary": "우체국보험 신상품 2종 출시… “노후 준비와 첨단치료 부담 해소” 한국보험신문",
+      "content": "국민의 든든한 노후를 돕는 연금보험과 첨단 치료를 안심하고 받을 수 있도록 보장하는 우체국보험 신상품 2종이 출시된다.\n과학기술정보통신부 우정사업본부는 오는 25일부터 안정적 노후 대비와 의료비 부담 완화를 위한 신규 우체국보험 2종을 판매한다고 24일 밝혔다.\n먼저 ‘(무)우체국보너스팡팡연금보험’(이하 팡팡연금보험)은 우체국보험에 공통으로 적용하는 기본 적립액 외에 2가지의 보너스(운용, 유지)를 추가로 제공하는 등 연금 보장을 강화했다.\n운용보너스는 가입 후 3년마다 우체국보험 적립금을 운용해 발생하는 운용자산 이익률에 따라 적립해주는 것으로, 고객의 자산을 운영해 얻은 성과의 일부를 고객에게 돌려준다. 유지보너스는 연금 개시일까지 유지 시 11%를 추가로 적립해 주는 것으로 ‘연금강화형’으로 가입 시 제공된다.\n우정사업본부는 “국영보험으로서 고객에게 더 큰 연금 보장을 제공하기 위해 이 같은 혜택을 도입했다”고 설명했다.\n주요 질병(암·뇌·심장 질환)의 오랜 치료 기간 동안 경제적 부담을 덜고 치료에만 집중할 수 있도록 ‘(무)우체국암뇌심주요치료비보험’(이하 주요치료비보험)도 출시된다.\n주요치료비보험은 진단, 수술, 입원 등 치료 전(全) 과정에 걸쳐 비급여·급여 여부 관계 없이 ‘주요치료’에 해당하면 폭넓은 보장이 가능하다. 최초 진단 이후에 10년간 여러 차례 치료를 받더라도 연 1회 한도 내에서 반복적으로 보험금을 지급 받을 수 있다.\n첨단치료에 대한 특약도 제공해 선택의 폭을 넓혔다. 최근 도입되기 시작한 항암중입자방사선치료의 경우 높은 치료 효과와 낮은 부작용으로 주목받고 있지만, 의료보험이 적용되지 않아 수천만 원에 달하는 비용이 뒤따른다. 중입자치료에 대한 특약을 선택하면 최대 3000만원의 보험금을 지급받을 수 있어 고액의 치료도 안정적으로 대비할 수 있다.\n보험상품에 대한 자세한 내용은 우체국보험 누리집에서 상품 약관 등을 통해 확인할 수 있으며, 가까운 우체국(우체국FC)에서 문의 및 상담을 받을 수 있다.\n곽병진 우정사업본부장 직무대행은 “이번 신상품은 고객이 체감할 수 있는 보험서비스를 제공하기 위해 우체국보험이 제공할 수 있는 최고의 보장 혜택을 담았다”며 “앞으로도 고객에게 가장 좋은 상품을 개발하기 위해 노력하겠다”고 말했다.\n박성용 기자\n대한민국 보험과 은행, 금융을 읽는 [한국보험신문]",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3c2hxZmhYVkVQVGlvblY5ZmZpUlVwVVJpSlI0SGlZc0xEV0d4aVJrcTVaS2QwREZXTDRGVjBhRWQwbHlFRG1iMk9zS0hHUUZDRUhGS1JZZW5WQ1JJUWJBQWtkd3ctYW0yZEhn0gFvQVVfeXFMTWM4eVZqNFo3cmhNRW43eHdDSGhBTkJmYkExMmk1QWJ5dDVPaWpnSl9SSF9HQVl4WVNXYmFKMk5qR1Bnb0lCRVlCMEZZQ3BDUFYtUElSSEJ1MGFpYkJyb0k5TVgtbkhsek5JMGhta2ZV?oc=5",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=87466",
+      "publisher_url": "https://www.insnews.co.kr/news/articleView.html?idxno=87466",
+      "source": "한국보험신문",
+      "domain": "insnews.co.kr",
+      "published_at": "2025-11-24T08:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:09:59.046877+00:00"
     },
     {
       "id": "f8f16d82c5f3ae5b",
@@ -2378,21 +2363,6 @@
       "content_fetched_at": "2026-12-08T07:28:15.513065+00:00"
     },
     {
-      "id": "899eb562064bd225",
-      "category": "product",
-      "title": "치매간병부터 중증질환 대비까지… 우체국보험 신상품 2종 출시 - 한국보험신문",
-      "summary": "치매간병부터 중증질환 대비까지… 우체국보험 신상품 2종 출시 한국보험신문",
-      "content": "과학기술정보통신부 우정사업본부는 치매 돌봄비용과 주요 3대 질환(암·뇌·심장)에 대한 보장을 강화한 신규 보험 2종 ‘(무)우체국치매요양간병보험’과 ‘(무)우체국New건강클리닉보험’을 지난 12일부터 판매하고 있다.\n(무)우체국치매요양간병보험은 초기치매부터 중증 치매까지 체계적으로 보장한다. 최근 치매보험에 대한 수요를 반영해 치매 진단뿐만 아니라 치매로 발생하는 돌봄비용(시설급여, 재가급여, 간병인 등)까지 포괄적으로 보장한다.\n이 상품은 75세까지 가입할 수 있고, 유병자도 가입 가능해 치매 간병에 따른 사각지대를 해소할 수 있다. 보장 기간은 최대 90세·100세까지이고, 보험료 부담을 줄일 수 있는 해약환급금 미지급형으로도 가입할 수 있다.\n또한 경도치매 상태로 진단 확정 시 1000만원, 중증치매의 경우 최대 2000만원의 보험금이 지급된다. 치매로 인한 장기요양등급 판정을 받으면 인지지원등급부터 진단보험금이 지급된다. 그 외에도 간병인 사용 보험금, 재가·시설급여 지원금, 치매 검사비 지원금, 급여치매치료제 지원금 등 필요에 따라 다양한 보장을 선택할 수 있다.\n우정사업본부는 3대 질환을 대비하면서 생활 속 크고 작은 질병과 재해로 인한 입원·수술비까지 보장하는 ‘(무)우체국New건강클리닉보험’(이하 New건강클리닉보험)도 출시했다.\n기존 건강보험은 복잡한 특약으로 보장 내용을 이해하기 어렵고 특약을 추가하다 보면 보험료가 계획보다 비싸지는 경우가 많다. 이에 New건강클리닉보험은 복잡한 특약 없이 주계약 하나만으로 주요 보장을 모두 담아 소비자가 쉽고 간편하게 가입할 수 있도록 설계됐다.\n비교적 갱신 기간이 긴 20년형 또는 비갱신형으로 운영해 보험료 인상 부담을 해소했고, 국민체육공단 주관 국민체력100 인증 시 보험료 일부 지원 등 예방 중심의 건강관리와 보험 혜택 연계도 시도했다.\n또한 고액의 치료비가 소요되는 3대 질병 진단비 최대 3000만원, 중증 수술 최대 500만원 및 중증 장해 최대 2000만원 등 실생활에서 부담이 큰 의료비를 중점 보장해 예기치 못한 상황에도 안정적으로 대비할 수 있다.\n보험상품에 대한 자세한 내용은 우체국보험 홈페이지에서 약관 등을 통해 확인할 수 있으며, 가까운 우체국(우체국FC)에서 문의 및 상담을 받을 수 있다.\n조해근 우정사업본부장은 “이번 우체국보험 신상품은 국민의 건강과 노후 돌봄에 대한 불안을 덜어드리는 것에 중점을 뒀다”며 “앞으로도 사회적 변화에 따라 필요성이 높아지는 보장을 지속 확대해 국민에게 사랑받는 공적 보험으로서 역할을 강화해 나가겠다”고 말했다.\n손민아 기자\n대한민국 보험과 은행, 금융을 읽는 [한국보험신문]",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04Z2dFWkNyM1FXazFQRmpfTW9CR1NmSDdqR0NEQldOaW96amxFcTdib0Y4NXp2Rzl3M3ctWHRfR04xeUxwOWtrX0ZXUTdOTEVyRWl2RER1TkJKcWZEYmJGYzdUU1JEczNkb2l30gFvQVVfeXFMTjhHdnJPSk1Ma0VnUDZqZFo2UHVCandROUFPbXVGVmxKNU9yRHZtSXRDQTBETkJIWDh1ZHZQMVlXZExDQlZqTUM0VEZWMkNOb3VzUGRLUmV6eE5ZLUthT2Q4MEhGVUJPOU5DeWRPaGs0?oc=5",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=86048",
-      "publisher_url": "https://www.insnews.co.kr/news/articleView.html?idxno=86048",
-      "source": "한국보험신문",
-      "domain": "insnews.co.kr",
-      "published_at": "2025-09-16T07:00:00+00:00",
-      "content_fetched_at": "2026-12-08T13:29:12.899780+00:00"
-    },
-    {
       "id": "009ad4918b546001",
       "category": "medical",
       "title": "“이제 더 이상 무섭지 않아요”...내 유전자에 맞는 항암신약 나온다는데 - 매일경제",
@@ -2423,36 +2393,6 @@
       "content_fetched_at": "2026-11-17T13:48:10.786341+00:00"
     },
     {
-      "id": "8b8831b0a1f8a121",
-      "category": "medical",
-      "title": "연세암병원, 하반기 중입자 치료기 추가 가동...전방위 암치료 고도화 - 의학신문",
-      "summary": "연세암병원, 하반기 중입자 치료기 추가 가동...전방위 암치료 고도화 의학신문",
-      "content": "[의학신문·일간보사=이재원 기자] 연세암병원이 올해 하반기 중입자 겐트리 치료기 1대를 추가 가동한다. 고정형(고정빔) 1대와 회전형 겐트리 2대, 총 3대의 중입자 치료기 가동을 계기로 통합형 암 치료 플랫폼의 비전을 본격화한다. 암의 전 생애주기를 아우르는 케어시스템을 구축하고, 난치 암 극복을 위한 신약 임상과 중개연구, 다학제 진료, 로봇수술 그리고 빅데이터와 AI를 활용해 전방위 암 치료를 고도화할 계획이다.\n연세암병원 최진섭 병원장은 17일 열린 기자간담회에서 3대 난치암의 치료 성적을 밝히며 중입자치료를 포함한 전방위 암 치료 시스템 구축 로드맵을 밝혔다.\n연세암병원은 1969년 국내 최초 암 치료 전문기관으로 설립됐다. 이후 국내 처음으로 선형가속기를 도입하고, 골수이식에 성공하는 등 암 치료의 역사를 만들어왔다. 또 국내 최초로 로봇 수술기를 도입하고, 2023년 중입자치료기를 도입하는 등 최신 암 치료를 선도하고 있다. 2025년 6월 현재까지 고정형 중입자 치료기로는 전립선암 환자 528명이 치료받았으며, 회전형 치료기로는 췌장암 환자 100명, 간암환자는 17명, 폐암환자는 30명이 치료받았다.\n연구 분야에서도 국내에서 유일하게 네이처(Nature) 선정 세계 암 연구 분야 100대 의료기관으로 이름을 올리는 등 세계적인 성과를 거두고 있다.\n최진섭 병원장은 “지난 56년의 암 치료 경험과 끊임없는 혁신을 통해 연세암병원은 암 치료에서 새로운 미래를 열어가고 있다”라며 “하반기 중입자치료기를 완전히 가동하며 신약 치료, 중개연구, 다학제 진료, 로봇수술 등 전방위 암 치료 시스템을 갖추고, 빅데이터와 AI를 활용한 정밀의료를 통해 암 치료의 미래를 열어가겠다”라고 밝혔다.\n연세암병원의 대표 난치 암 치료 성적도 주목된다. 연세암병원에 따르면 2015~2019년까지 5년간 국내 폐암의 상대 생존율은 34.7%인데 반해 연세암병원의 상대 생존율은 43.7%다. 같은 기간 간암의 경우 국내 상대 생존율은 37.7%, 연세암병원은 39.9%로 나타났다. 췌장암의 경우 연세암병원의 상대 생존율은 16.5%로, 국내 상대 생존율 13.9%보다 높다.\n폐암은 기존 표준치료의 한계를 극복하기 위해 전 주기에 걸친 신약 임상 치료 프로그램을 도입하고, 기존 면역, 표적 및 세포독성 항암제에 내성을 보인 환자를 위한 치료 대안을 제시하는 중개연구를 진행 중이다.\n실제 폐선암 4기 환자가 2014년 1세대 표적치료제 효과가 없어 3세대 표적치료제 1상 임상연구에 참여해 8년 이상 생존한 기록이 있다. 또한 83세의 고령으로 폐 기능이 충분하지 않고 장기간의 만성 기저질환을 앓고 있는 환자에게 수술 대신 중입자치료를 시행해 종양을 소멸시키고 현재 무병 상태로 관찰 중이다. 중입자치료는 치료가 어려운 폐암 환자에게 있어 기존의 방사선 치료법인 ‘정위체부방사선치료(SBRT)’ 보다 부작용 발생 위험이 적어 긍정적인 치료 대안이 될 수 있다. 한편, 전립선암에 이어 지난해 6월 폐암 환자에게 적용을 시작한 중입자치료는 지금까지 30명의 폐암 ",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXSmtsOWZHcHNYUnVQVXd6dUhXaEU3WDNkbWdRaVRHN183NzU3Qm1pb05Cd2hyQ1pQQUxpaWtTbEF1U0pJS2dLcG5aR3FPWnRkRjdQUS1xX0wtcFMwb0lNM1lNWV9qMTdneEE?oc=5",
-      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=2251144",
-      "publisher_url": "https://www.bosa.co.kr/news/articleView.html?idxno=2251144",
-      "source": "의학신문",
-      "domain": "bosa.co.kr",
-      "published_at": "2025-06-18T07:00:00+00:00",
-      "content_fetched_at": "2026-12-06T13:05:57.525575+00:00"
-    },
-    {
-      "id": "f780f2b9826e1058",
-      "category": "medical",
-      "title": "연세암병원, 전 생애주기 암 케어 본격화…하반기 중입자 풀가동 - 지디넷코리아",
-      "summary": "연세암병원, 전 생애주기 암 케어 본격화…하반기 중입자 풀가동 지디넷코리아",
-      "content": "연세암병원이 하반기 중입자치료기 완전가동과 함께 전방위 암치료 시스템 구축 로드맵을 밝혔다.\n연세암병원 최진섭 병원장은 기자간담회에서 “지난 56년의 암치료 경험과 끊임 없는 혁신을 통해 연세암병원은 암치료의 새 미래를 열어가고 있다. 하반기 중입자치료기를 완전히 가동하며 신약치료, 중개연구, 다학제진료, 로봇수술 등 전방위 암 치료 시스템을 갖추고 빅데이터와 AI를 활용한 정밀의료를 통해 암치료의 미래를 열어가겠다”고 밝혔다.\n이날 간담회에서 연세암병원은 3대 난치암 치료 성적도 발표했다. 병원측에 따르면 2015년부터 2019년까지 5년간 국내 암종의 상대생존율을 보면 폐암 34.7%, 간암 37.7%, 췌장암 16.5%인데 반해, 연세암병원은 폐암의 경우 43.7%로 9%p 높았고, 간암은 39.9%로 2.2%p, 췌장암은 16.5%로 2.6%p 높았다\n이러한 성과는 치료 효과를 높일 수 있는 방법을 꾸준히 모색하고 있기 때문이다. 폐암의 경우 기존 표준치료의 한계를 극복하기 위해 전주기에 걸친 신약 임상 치료프로그램을 도입하고, 기존 면역, 표적 및 세포독성 항암제애 내성을 보인 환자를 위한 치료 대안을 제시하는 중개연구도 진행 중이다.\n일례로 83세의 고령으로 폐기느잉 충분하지 않고 장기간의 만성 기저질환을 앓고 있는 환자에게 수술 대신 중입자치료를 시행해 종양을 소멸시키고 현재 무병상태로 관찰중이다.\n중입자치료는 치료가 어려운 폐암 환자에게 있어 기존의 방사선 치료법인 정위체부방사선치료(SBRT) 보다 부작용 발생 위험이 적어 긍정적인 치료 대안이 될 수 있다. 연세암병원은 지난해 6월 폐암환자에 중입자치료를 적용을 시작해 30명을 치료했다.\n간암은 근치적 치료 방법인 수술과 간이식, 국소 소작술(고주파 열치료, 냉동치료)과 함께 간동맥 화학색전술, 방사선 색전술, 외부 방사선 조사, 전신 치료(항암치료, 면역치료) 등 다양한 치료를 병행하며 생존율을 높이고 있다. 특히 중입자치료기 도입으로 근치적 치료 효과도 상승하고 있는데, 갠트리(회전형) 치료기를 가동하며 중입자치료를 시작한 간암 부문에서는 간 부분 절제술 후 간 내 재발환자 등 기존에 치료가 제한적이었던 사례를 포함해 17명의 간암환자가 치료를 받았다.\n췌장암은 신약‧항암치료를 통해 생존율을 높였다고 한다. 현재 연세암병원에서 120명 이상의 임상시험 전묵가가 참여해 연 400건 이상의 글로벌 임상시험을 수행하고 있으며, 중입자도 적극 활용해 100명의 환자가 치료받았다. 일례로 70대 여성 췌장암 3기 환자는 6개월간 항암치료를 받고 중입자치료 후 8개월 추적검사에서 종양의 크기가 급격한 감소세를 보이며 현재는 흔적만 남아있는 성과를 거두고 있다.\n\n난치 암 정복 위한 인프라 확대와 치료 시스템 고도화\n연세암병원은 그간 쌓아온 임상·연구 노하우를 바탕으로 난치 암 정복을 위한 인프라 확대와 함께 치료 시스템을 더욱 고도화한다는 방침이다.\n올해 하반기에는 중입자 갠트리 치료기 1대를 추가 가동하며 총 3대의 치료기 가동과 함께 두경부암‧골육종암 등으로 치료 암종도 확대",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VLXJ6cWc4cUgzX09IRl83eUlvTjF4c3REZDFQQVREV095a1oxanlreGdMX0xHc05oNGxfbWwxOFlNY200SG4wM1lmNlZqa0ctTERua0V3?oc=5",
-      "url": "https://zdnet.co.kr/view/?no=20250618150127",
-      "publisher_url": "https://zdnet.co.kr/view/?no=20250618150127",
-      "source": "지디넷코리아",
-      "domain": "zdnet.co.kr",
-      "published_at": "2025-06-18T07:00:00+00:00",
-      "content_fetched_at": "2026-12-05T01:32:42.399553+00:00"
-    },
-    {
       "id": "befadeed48b66bd6",
       "category": "medical",
       "title": "연세암병원, 하반기 중입자 풀가동 ‘통합 암 치료 플랫폼’ 현실화 - 메디포뉴스",
@@ -2466,6 +2406,21 @@
       "domain": "medifonews.com",
       "published_at": "2025-06-18T07:00:00+00:00",
       "content_fetched_at": "2026-12-05T18:59:58.392032+00:00"
+    },
+    {
+      "id": "8b8831b0a1f8a121",
+      "category": "medical",
+      "title": "연세암병원, 하반기 중입자 치료기 추가 가동...전방위 암치료 고도화 - 의학신문",
+      "summary": "연세암병원, 하반기 중입자 치료기 추가 가동...전방위 암치료 고도화 의학신문",
+      "content": "[의학신문·일간보사=이재원 기자] 연세암병원이 올해 하반기 중입자 겐트리 치료기 1대를 추가 가동한다. 고정형(고정빔) 1대와 회전형 겐트리 2대, 총 3대의 중입자 치료기 가동을 계기로 통합형 암 치료 플랫폼의 비전을 본격화한다. 암의 전 생애주기를 아우르는 케어시스템을 구축하고, 난치 암 극복을 위한 신약 임상과 중개연구, 다학제 진료, 로봇수술 그리고 빅데이터와 AI를 활용해 전방위 암 치료를 고도화할 계획이다.\n연세암병원 최진섭 병원장은 17일 열린 기자간담회에서 3대 난치암의 치료 성적을 밝히며 중입자치료를 포함한 전방위 암 치료 시스템 구축 로드맵을 밝혔다.\n연세암병원은 1969년 국내 최초 암 치료 전문기관으로 설립됐다. 이후 국내 처음으로 선형가속기를 도입하고, 골수이식에 성공하는 등 암 치료의 역사를 만들어왔다. 또 국내 최초로 로봇 수술기를 도입하고, 2023년 중입자치료기를 도입하는 등 최신 암 치료를 선도하고 있다. 2025년 6월 현재까지 고정형 중입자 치료기로는 전립선암 환자 528명이 치료받았으며, 회전형 치료기로는 췌장암 환자 100명, 간암환자는 17명, 폐암환자는 30명이 치료받았다.\n연구 분야에서도 국내에서 유일하게 네이처(Nature) 선정 세계 암 연구 분야 100대 의료기관으로 이름을 올리는 등 세계적인 성과를 거두고 있다.\n최진섭 병원장은 “지난 56년의 암 치료 경험과 끊임없는 혁신을 통해 연세암병원은 암 치료에서 새로운 미래를 열어가고 있다”라며 “하반기 중입자치료기를 완전히 가동하며 신약 치료, 중개연구, 다학제 진료, 로봇수술 등 전방위 암 치료 시스템을 갖추고, 빅데이터와 AI를 활용한 정밀의료를 통해 암 치료의 미래를 열어가겠다”라고 밝혔다.\n연세암병원의 대표 난치 암 치료 성적도 주목된다. 연세암병원에 따르면 2015~2019년까지 5년간 국내 폐암의 상대 생존율은 34.7%인데 반해 연세암병원의 상대 생존율은 43.7%다. 같은 기간 간암의 경우 국내 상대 생존율은 37.7%, 연세암병원은 39.9%로 나타났다. 췌장암의 경우 연세암병원의 상대 생존율은 16.5%로, 국내 상대 생존율 13.9%보다 높다.\n폐암은 기존 표준치료의 한계를 극복하기 위해 전 주기에 걸친 신약 임상 치료 프로그램을 도입하고, 기존 면역, 표적 및 세포독성 항암제에 내성을 보인 환자를 위한 치료 대안을 제시하는 중개연구를 진행 중이다.\n실제 폐선암 4기 환자가 2014년 1세대 표적치료제 효과가 없어 3세대 표적치료제 1상 임상연구에 참여해 8년 이상 생존한 기록이 있다. 또한 83세의 고령으로 폐 기능이 충분하지 않고 장기간의 만성 기저질환을 앓고 있는 환자에게 수술 대신 중입자치료를 시행해 종양을 소멸시키고 현재 무병 상태로 관찰 중이다. 중입자치료는 치료가 어려운 폐암 환자에게 있어 기존의 방사선 치료법인 ‘정위체부방사선치료(SBRT)’ 보다 부작용 발생 위험이 적어 긍정적인 치료 대안이 될 수 있다. 한편, 전립선암에 이어 지난해 6월 폐암 환자에게 적용을 시작한 중입자치료는 지금까지 30명의 폐암 ",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXSmtsOWZHcHNYUnVQVXd6dUhXaEU3WDNkbWdRaVRHN183NzU3Qm1pb05Cd2hyQ1pQQUxpaWtTbEF1U0pJS2dLcG5aR3FPWnRkRjdQUS1xX0wtcFMwb0lNM1lNWV9qMTdneEE?oc=5",
+      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=2251144",
+      "publisher_url": "https://www.bosa.co.kr/news/articleView.html?idxno=2251144",
+      "source": "의학신문",
+      "domain": "bosa.co.kr",
+      "published_at": "2025-06-18T07:00:00+00:00",
+      "content_fetched_at": "2026-12-06T13:05:57.525575+00:00"
     },
     {
       "id": "41b496c0955c843e",
@@ -2526,21 +2481,6 @@
       "domain": "koreahealthlog.com",
       "published_at": "2025-05-16T07:00:00+00:00",
       "content_fetched_at": "2026-12-05T01:32:50.828911+00:00"
-    },
-    {
-      "id": "75c2893c74cf777c",
-      "category": "medical",
-      "title": "[HOSPITAL UNIQUE] 2025년 5월 13일자 - 병원신문",
-      "summary": "[HOSPITAL UNIQUE] 2025년 5월 13일자 병원신문",
-      "content": "◆ 성빈센트병원, ‘2025년 AI 바우처 지원사업’ 선정\n가톨릭대학교 성빈센트병원이 과학기술정보통신부와 정보통신산업진흥원이 주관하는 ‘2025년 AI(인공지능) 바우처 지원사업’ 수요기관에 선정됐다.\n이에 성빈센트병원 정신건강의학과는 오는 11월까지 최대 2억원의 바우처를 지원받아, ‘AI기반 뇌영상 분석 솔루션을 활용한 치매 정밀 치료 연구’를 진행하게 됐다.\n정신건강의학과 엄유현 교수(책임연구자)를 필두로 한 연구팀은 이번 연구에서 뇌 질환 진단·치료 인공지능(AI) 전문기업 뉴로핏의 ‘뉴로핏 아쿠아 AD(Neurophet Aqua AD)’ 솔루션을 이용해 치매 치료제 처방의 정밀도를 높이고, 치료제의 부작용을 체계적으로 모니터링을 시작할 예정이다.\n특히 연구팀은 AI 기술과 임상 전문성이 결합 된 이번 연구가 향후 국내 치매 진료 환경의 혁신적인 전환점 마련에 이바지할 수 있을 것으로 기대하고 있다.\n엄유현 교수는 “이번 연구는 항아밀로이드 단일항체 치료제 시대에 정밀 진단과 부작용 모니터링이라는 새로운 치료 패러다임을 제시한다는 점에서 큰 의미가 있다”며 “AI 기반 뇌영상 분석 기술을 통해 개별 환자의 뇌 상태를 정밀하게 파악하고, 맞춤형 치료 전략을 수립할 수 있을 것으로 기대한다”고 밝혔다.\n이어 엄 교수는 “정신건강의학과 영역에서 AI를 활용해 치매 치료제의 효과와 안전성을 동시에 관리하는 시도는 국내에서도 드문 사례”라며 “성빈센트병원이 정밀의료의 새로운 기준을 제시하고, 치매 극복을 위한 국가적 흐름에 선도적으로 기여할 수 있도록 최선을 다하겠다”고 강조했다.\n한편 AI 바우처 지원사업은 AI 기술이 필요한 수요기관에 바우처 형태로 최대 2억 원을 지원, AI 솔루션 공급기업의 기술 도입을 촉진하는 사업이다.<오민호·omh@kha.or.kr>\n◆ 명지병원, 갑상선암 치료 권위자 김정수 교수 진료 개시\n- 피부견인장치 기반 국내 최초 무기하 내시경 갑상선절제술 시행\n갑상선암 치료 권위자인 외과 김정수 교수가 5월 12일부터 명지병원에서 진료를 시작했다.\n김정수 교수는 가톨릭대학교 의과대학을 졸업하고 동대학원에서 석·박사 학위를 취득한 뒤, 의정부성모병원과 서울성모병원에서 30여 년간 갑상선암 및 질환 진료·연구에 매진해왔다.\n특히 1999년 내시경 수술 시 시야 확보를 위한 피부견인장치를 개발하고, 이를 활용한 국내 최초 무기하(無氣下) 내시경 갑상선절제술에 성공해 갑상선 내시경 수술의 새 지평을 열었다.\n또 림프절 절제술이나 임파선 생검 등 수술 후 합병증을 최소화할 수 있는 다양한 술식을 고안·적용하며, 환자 안전과 치료의 완성도를 동시에 끌어올리는데 주력해 왔다.\n학술적으로도 ‘무기하 내시경 갑상선절제술에 대한 보고’를 비롯해 다수 논문을 미국 내시경학회지와 외과학회지 등 세계적 권위의 학술지에 게재하며 국제적으로도 전문성을 인정받았다.\n아울러 대한갑상선내분비외과학회장, 한국신경모니터링학회장, 대한갑상선학회 부회장, 한국유방암학회 부회장, 두경부종양학회 상임이사를 역임하며, 국내 갑상선 수술과 치료 분야 발전을 이",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01N3ZkWVIwdDhZRkZDdlRpQUNmSkZPZDB2SWJKeEZlbTREU3ZoTW9lZFgtcVhmN2ZEeDdQRGcyM1JlWXBVNzF4R21CN1diWlhqbzFiRG1lYktVQ0VyWTFmcWZsMEVSdWxoZGc?oc=5",
-      "url": "https://www.khanews.com/news/articleView.html?idxno=233148",
-      "publisher_url": "https://www.khanews.com/news/articleView.html?idxno=233148",
-      "source": "병원신문",
-      "domain": "khanews.com",
-      "published_at": "2025-05-13T07:00:00+00:00",
-      "content_fetched_at": "2026-12-08T13:29:15.582596+00:00"
     },
     {
       "id": "b9658b618d32ddb9",
@@ -2618,6 +2558,21 @@
       "content_fetched_at": ""
     },
     {
+      "id": "c741f7266378d5fc",
+      "category": "disease",
+      "title": "폭삭 늙던 뇌가 젊어진다, 40대에 꼭 해야 할 2가지 - 중앙일보",
+      "summary": "폭삭 늙던 뇌가 젊어진다, 40대에 꼭 해야 할 2가지 중앙일보",
+      "content": "추천! 더중플-불로장생의 꿈: 바이오혁명\n“질병 중 75%는 예방할 수 있다.”\n미국 하버드대 인류학 교수 대니얼 리버먼의 주장이다. 그는 현재의 의료 시스템이 그러지 못하는 건 지나치게 ‘노년’에 집중된 시스템에서 원인을 찾는다.\n암, 치매, 심장질환 등 치명적 질병에 대해 ‘걸린 뒤 치료 방법’을 모색하는 데 집중해 왔다는 것이다. 하지만 노년은 결과를 바꾸기엔 너무 늦고 효과도 미미한 시기다.\n최근에 와서야 중년의 잠재력에 과학자들이 주목하고 있다. 중년이 신체 건강뿐 아니라 정신 건강의 갈림길이자 전환기라는 사실이 밝혀지면서다.\n중년 시기 건강 자산을 쌓기 위한 방법은 무엇일까. 우리는 무엇을 언제 어떻게 먹고, 어떤 곳에 더 관심을 기울여야 할까.\n더중앙플러스 ‘불로장생의 꿈: 바이오혁명’ (https://www.joongang.co.kr/plus/series/152)에선 나이를 거스르는 식사법과 운동법에 대한 자세한 정보를 신뢰성 높은 것만 선별해 제공한다. 치매, 당뇨, 암, 노화에 대한 최신 정보를 전문의와 세계적 석학과의 인터뷰와 검증된 논문을 통해 제공한다.\n① 뇌 건강 위해 중년에 챙겨야 할 대원칙\n중년의 시작, 마흔 살이 넘어가면 신체는 노화의 급행열차를 탄다. 핏속에 염증이 증가하고 신진대사가 느려진다. 뇌에도 중년의 위기가 찾아온다. 부피가 쪼그라들고 학습이 더뎌진다. 마흔이 넘으면 뇌는 치매의 갈림길에 선다.\n뇌의 해마와 백질의 부피 변화는 뇌를 찍은 MRI 영상에서도 뚜렷이 나타난다. 그 결과 유동적 지능, 기억력, 처리 속도가 모두 떨어진다. 유동적 지능은 지금까지 경험해 본 적이 없는 문제를 해결하는 능력을 말한다.\n그런데 단 하나 결정화된 지능만 올라가 있다. 결정화된 지능은 지금까지 획득한 경험과 이해한 지식으로 문제를 해결하는 능력이다. 연륜과 지혜는 생기는데, 순발력은 떨어진다는 것은 과학적으로도 사실이다.\n하지만 노화의 속도는 모든 사람에게 공평하지만은 않다. 어떤 사람은 노화가 역전되기도 하고, 어떤 사람은 폭삭 늙어버리기도 한다. 중년을 어떻게 보내느냐에 따라 치매가 일찍 오느냐, 지연되느냐가 결정된다.\n심지어 똑같은 유전자를 가졌어도 발현 수준의 차이가 사람마다 큰 차이를 보인다. 이런 개인차를 유전자 이질성이라고 하는데 성장기보다 노화기에서 더 커진다. 특히 뇌에 작용하는 유전자는 사람마다 더 큰 편차를 보인다. 이 개인차가 커지는 시기 역시 50대를 즈음한 중년이다.\n그렇다면 무엇을 어떻게 해야, 우리는 중년의 위기를 기회로 바꿀 수 있을까.\n우선 랜싯위원회의 2020년 치매 예방 보고서를 보자. 이 보고서는 치매 예방과 관련한 모든 연구를 집대성한 메타 분석 연구로 교과서처럼 인용된다. 여기에선 중년, 즉 45~65세에서 치매 위험을 높이는 요인 5가지를 명시한다.\n청각 손실, 외상성 뇌 손상, 고혈압, 음주, 비만 순으로 기여도가 크다. 특히 모든 원인을 통틀어 청각 손실은 가장 치명적이다. 청력이 25dB보다 낮다면 반드시 보청기를 껴야 한다.\n중년의 뇌 건강을 지키는 데 가장 좋은",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiUE5CcjNGeGhrVXh6VnhjS2pJb2MzYlJBNWhTRDV4VDVOS3NpclBrQlNmWWpKNUpKSTEyT3F6eWstZGE1N0lyRmF2Y25veGlnU0hZNFpR?oc=5",
+      "url": "https://www.joongang.co.kr/article/25278125",
+      "publisher_url": "https://www.joongang.co.kr/article/25278125",
+      "source": "중앙일보",
+      "domain": "joongang.co.kr",
+      "published_at": "2024-09-16T07:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:10:03.612375+00:00"
+    },
+    {
       "id": "c3226820e3937c20",
       "category": "disease",
       "title": "\"혈관은 또다른 장기\"…고규영 IBS 단장, '혈관내피세포' 분석한 종설 논문 발표 - DongA Science",
@@ -2678,21 +2633,6 @@
       "content_fetched_at": "2026-11-21T07:15:07.482547+00:00"
     },
     {
-      "id": "3b847cc0e560d6f0",
-      "category": "healthcare",
-      "title": "실손 빼먹기의 단맛 어느 개원의사 고백 - 매일경제",
-      "summary": "실손 빼먹기의 단맛 어느 개원의사 고백 매일경제",
-      "content": "Key Points\n- \n개원의 A씨는 실손보험 비급여 항목 관리가 '무정부 상태'라며, 의사들이 실손보험금을 최대한 활용하지 않으면 '바보'가 되는 분위기가 형성되었다고 고백했어요. 💰\n- \n독감 수액 '페라미플루' 가격이 공급가 대비 200% 이상 폭등하는 등, 비급여 항목의 가격이 부풀려져 보험금 누수가 심각한 상황이에요. 📈\n- \n실손보험 비급여 진료 쏠림 현상으로 정신의학과, 비뇨의학과, 성형외과 등 특정 진료과의 보험금 지급액이 급증하고 있으며, 이는 의료 인력 불균형을 심화시킬 수 있어요. 🏥\n- \n국내 실손보험은 비급여 진료를 검증할 체계가 부족해 도덕적 해이 방지책이 미흡하며, 미국·독일 등 해외 사례와 같이 보험사와 의료기관 간 협약을 통한 관리 제도 도입이 시급하다는 지적이 나와요. ✍️\n1. 사건 개요: 무슨 일이 있었나?\n최근 한 수도권 개원의사의 내부 고발을 통해 실손의료보험 비급여 항목 관리의 허점과 이로 인한 의사들의 도덕적 해이가 심각한 수준이라는 사실이 드러났어요. 🏥 의사 A씨는 필요한 진료보다 실손보험금을 더 많이 타내려는 분위기가 만연하며, 특히 독감 수액인 '페라미플루'의 경우 출시 당시 2만 4천 원이었던 공급가가 현재 16만 원까지 치솟았음에도 의사들이 이를 정상적인 진료비로 청구하고 있다고 밝혔습니다. 📈 이는 실손보험 제도가 악용되어 의료비 상승의 주요 원인이 되고 있음을 보여주는 단적인 예시랍니다. 💰\n이러한 상황은 단순히 특정 의약품 가격의 폭등에 그치지 않고, 비급여 항목 전반에 걸친 '뻥튀기' 진료비 청구로 이어지고 있어요. 📑 비급여 진료는 건강보험심사평가원의 심사나 통제 없이 의료기관이 자체적으로 가격을 책정하기 때문에, 보험사가 이를 제대로 관리하기 어렵다는 점이 문제로 지적됩니다. 🧐 특히, 흉터 치료제로 나온 제품을 승인된 적응증과 다른 수술에 사용하여 실손보험금을 청구하는 행태까지 발생하고 있으며, 이는 환자에게 불필요한 의료 서비스를 제공하고 보험금을 누수시키는 결과를 낳고 있습니다. ✍️\n이는 결국 선량한 보험 가입자들의 보험료 인상으로 이어져 사회 전체의 부담을 가중시키고 있어요. 😥 더 나아가, 실손보험을 통해 비급여 진료 수입을 쉽게 얻을 수 있다는 인식은 필수 의료 분야의 의사 부족 현상과 인기 진료과의 쏠림 현상을 심화시키는 요인으로 작용하기도 합니다. 📊 이러한 문제점을 해결하기 위해 실손보험 개편에 대한 목소리가 높아지고 있으며, 현재가 제도를 개선할 중요한 시점이라는 분석이 나오고 있어요. ⏳\n2. 심층 분석: 이 뉴스는 왜 나왔나?\n최근 '실손보험 비급여 뻥튀기'라는 내용의 기사가 보도되면서, 의료계 내부에서 벌어지고 있는 일부 의사들의 도덕적 해이 문제와 실손보험 제도의 허점이 수면 위로 떠올랐어요. 🧐 이번 뉴스는 단순히 특정 의사의 폭로에 그치지 않고, 실손보험이 유발하는 의료시장 왜곡과 사회적 문제점을 다각도로 조명하고 있답니다. 🧐\n핵심적인 배경으로는 우리나라 실손보험의 비급여 항목 관리가 거의 '무정부 상태'에 가깝다는 점이 지적되고 있어요. ",
-      "content_status": "success",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41SDZJcDktQTM1NnRPWWRtSUtUb1ltUWQ0Qk5fbG9RRWtqZ1dNVHUzMHcxanBoZ2RnSldhSjZrTlN0UW1RQ2x5MXhHSDdZZw?oc=5",
-      "url": "https://www.mk.co.kr/news/it/10992080",
-      "publisher_url": "https://www.mk.co.kr/news/it/10992080",
-      "source": "매일경제",
-      "domain": "mk.co.kr",
-      "published_at": "2024-04-16T07:00:00+00:00",
-      "content_fetched_at": "2026-12-08T13:29:22.500393+00:00"
-    },
-    {
       "id": "de5f69ce4495ef74",
       "category": "disease",
       "title": "“고혈압·당뇨 환자, 적극적으로 약 먹어야 의료비 줄어” - 더메디컬",
@@ -2708,6 +2648,36 @@
       "content_fetched_at": "2026-12-08T13:29:25.296465+00:00"
     },
     {
+      "id": "2f9fd70b77163b77",
+      "category": "medical",
+      "title": "최신 의료 서적, '급성 골수성 백혈병' 外 - 경기메디뉴스",
+      "summary": "최신 의료 서적, '급성 골수성 백혈병' 外 경기메디뉴스",
+      "content": "■ 세브란스 주치의가 말해주는 ‘급성 골수성 백혈병’\n세브란스병원 혈액내과 정준원 교수와 연세대학교 민유홍 명예교수가 급성 골수성 백혈병 환자와 가족들에게 최신 의학 지식을 전달하기 위한 책 ‘급성 골수성 백혈병’을 최근 펴냈다.\n책은 총 3장으로 구성돼 있다. ▲1장 ‘급성 골수성 백혈병’에서는 AML의 원인과 증상, 진단, 치료, 신약 등 질환에 관한 기본적인 이해를 돕는다. ▲2장 ‘고령 급성 골수성 백혈병’에서 세포독성 항암치료를 받기 어려운 고령 AML 환자에게 사용하는 저강도 치료인 ‘저메틸화 치료’를 소개한다. 기타 표적 치료제 신약, 그리고 이에 대한 임상시험 결과도 들을 수 있다. ▲3장 ‘급성 전골수성 백혈병’ 에서는 AML의 한 종류인 급성 전골수성 백혈병(APL‧acute promyeloid leukemia)을 다룬다. AML 환자 중 10% 정도가 APL이며 평균 진단 나이가 45세로 비교적 젊다.\n정준원 교수는 “외래 진료 등 시간적 제한이 있어 AML 환자와 많은 대화를 나누지 못하는 것이 늘 안타까웠다”며 “AML에 관한 기본 정보와 최신 지견을 담은 이번 신간을 통해 환자들이 질환을 이해하는 데 도움이 되면 좋겠다”고 말했다.\n■ 서울성모병원 홍성후 교수, Minimally Invasive Urologic Surgery\n가톨릭대학교 서울성모병원 비뇨의학과 홍성후 교수가 영문 비뇨기암 복강경 및 로봇 수술 가이드(Minimally Invasive Urologic Surgery : A Step-by-Step Guide, 출판사 CRC Press)를 최근 발간했다. 홍 교수와 최근 서울성모병원에서 비뇨기종양 연수를 마친 카이스 후티(Qais Hooti, 오만 로열 병원) 비뇨의학과 전문의와의 공동 저술이다.\n이 책은 전립선암, 신장암, 방광암 등 비뇨기암의 수술적 치료 중 복강경 수술 및 로봇수술 같은 최소침습수술법을 자세히 다뤘다. 총 3개의 섹션으로, 섹션1 기본 준비사항(3개 챕터), 섹션2 비뇨기암 복강경수술(7개 챕터), 섹션3 비뇨기암 로봇수술(3개 챕터)로 구성되었다. 기존 수술 관련 책들이 텍스트 위주로 되어 있어 실제 수술을 하는데 이해하기 어려운 점들이 많이 있는데, 이 책은 수술에 필요한 준비물품부터 각 수술 단계의 사진에 수술 술기 및 팁을 함께 기술해 비뇨기암 복강경과 로봇수술을 쉽게 따라할 수 있도록 안내한 것이 특징이다.\n홍 교수는 “비뇨기암 복강경 및 로봇수술을 좀 더 쉽고 안전하게 시행하는 데 이 책이 도움이 되길 바란다고 말했다.\n■ 분당서울대병원 김나영 교수, 임상영역에서의 성차의학\n분당서울대병원 소화기내과 김나영 교수를 중심으로 국내 35명의 의학자들과 대한민국의학한림원(원장 왕규창), 한국과학기술젠더혁신센터(소장 이혜숙)가 힘을 합쳐 다양한 임상 분야에서 나타난 남녀 간 차이, ‘성차’를 체계화한 교과서 '임상영역에서의 성차의학'을 최근 출판했다.\n'임상영역에서의 성차의학'은 이러한 노력의 결실로, 소화기질환뿐만 아니라 ▲심혈관질환 ▲호흡기질환 ▲내분비대사질환 ▲류마티스질환 ",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GN1VDbl9jaHZnQXBHcUpaZW52eEhEY3ViQy1iR2xLTURCaUU4SzdwMmViN3JLaW1DT0p3Y29sRzYtRW5CZEFGR0ltWVlPanQ3VmVtSlozQ2NXZkRxX1pTMk1Edkpka2plV3c?oc=5",
+      "url": "http://www.ggmedinews.com/news/articleView.html?idxno=3554",
+      "publisher_url": "http://www.ggmedinews.com/news/articleView.html?idxno=3554",
+      "source": "경기메디뉴스",
+      "domain": "ggmedinews.com",
+      "published_at": "2023-01-04T08:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:10:07.104942+00:00"
+    },
+    {
+      "id": "db1dd4c433f13dbb",
+      "category": "medical",
+      "title": "[신년특집] 말기 암 환자, 근거 기반 ‘오프라벨’ 치료 법적 허용하자 - 코리아헬스로그",
+      "summary": "[신년특집] 말기 암 환자, 근거 기반 ‘오프라벨’ 치료 법적 허용하자 코리아헬스로그",
+      "content": "대한종양내과학회 안중배 이사장, 모든 암 급여치료비 5%에 의문 제기\n치료 효과 별 차등 급여 비율 적용 제안…“암 치료에 선별급여 확대를”\n국내 암 진단·치료 시스템은 세계 어디에 내놔도 뒤지지 않는다. 국가암검진시스템의 도입으로 한국인에게 다발하는 위암은 항암치료가 필요 없는 1기 상태 진단율이 70%에 육박한다. 국가암등록통계에 따르면, 위암 5년 생존율은 2015~2019년 기준 77.5%까지 올라갔다. 이는 2001~2005년과 비교할 때 19.5%포인트 상승한 수치다.\n대한종양내과학회 안중배 이사장(세브란스병원 혈액종양내과 교수)은 이것만 봐도 국내 암 진단·치료 시스템이 글로벌에서 상대적인 우위에 있다는 것을 보여준다고 역설했다. 무엇보다 지난 10년간 국내 암 치료환경이 눈에 띄게 발전했다는 안중배 이사장에게 무엇이 변했고, 올해 더 나은 암 치료환경을 위해 어떤 변화가 필요한지 들어봤다.\n- 국가암검진시스템으로 조기 암 발견율이 올라갔고, 암 치료 기술의 발달로 치료 성적도 향상됐다. 국내 암 환자에게도 그간 많은 변화가 있었을 듯하다. 어떤 변화들이 보여지나?\n암종 별로 굉장히 많은 부분에서 변화가 관찰된다. 2022년 하반기 세브란스병원에서 종양등록사업 25년 보고서를 만들었는데, 국내 암 전체 치료 성적만이 아니라 국내 4기 암 치료 성적도 예전에 비해 월등히 개선됐다. 말기 대장암(결장암 및 직장암 4기) 5년 생존율은 1995~1999년 15.6%에서 2010~2014년 24.2%로 향상됐다. 고령 암 환자의 치료 성적도 크게 올라갔다. 대장암 진단 당시 80세 이상 고령의 5년 생존율은 1995~1999년 21.6%에서 2010~2014년 41.6%로 과거에 비해 고령 암 환자도 2배 가까이 5년 넘게 산다는 이야기다.\n암의 조직학적 변화도 관찰된다. 폐암은 과거에는 담배와 관련된 편평상피암이 많았는데, 요즘은 선암이 많다. 이번 보고서에서 보면 1995년 전체 폐암에서 편평상피암과 선암의 비율이 각각 38.4%, 29.4%였는데, 2019년에는 편평상피암과 선암의 비율이 각각 16.7%, 68.5%로 큰 변화가 있었다. 또한 20~30년 전만해도 크론병 등과 같은 염증성장질환으로 인한 대장암 환자가 거의 없었는데, 최근에는 굉장히 많아졌다. 너무 많은 변화들이 있어 일일이 나열하기 어려울 정도다.\n- 최근 암 치료 환경이 엄청나게 변한 것 같다. 항암신약들이 쏟아져 나오고 로봇수술기도 4세대까지 업그레이드 됐다. 방사선 암치료 기술도 크게 발전했고, 2023년에는 세브란스병원에 중입자치료기도 들어온다. 또 전국의 암병원에 다학제시스템이 도입됐고, 1회 투약 비용이 5억원에 달하는 백혈병·림프종 치료제 킴리아에 건강보험도 적용된다.\n최근 10년 간 특히 많이 달라졌다. 우리나라 의료시스템 안에서 이 모든 게 다 가능해진 것 자체가 너무 신기할 정도로 국내 암 치료 환경이 좋아졌다. 차세대 염기서열 분석(Next Generation Sequencing·NGS) 검사만 해도 우리나라처럼 건강보험을 통해 100만원도",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QX3pwZHkyVVBpVXgxZnJNVmozWVY5SVZ1aTNGS01QUUhld0Z2VWd1OGtKLUt4R0Y5YVpzUEM3aHBRbTFkRjcwWHJ6My1GYUpMa3ZEVmk3dmVmcTF3WWxhR3B3N3ZNMFdYdkJtb19yZF9pd9IBdkFVX3lxTE82RjBhSjBkeTdhQW5pakU3d3pOUjJXUGNkNVRZeXk1ejBFLUJaUEpWN3pBQUJlNVI5QUd1YVVOaW1zb2M0VUlXamowZ2NLQllQMVRVa2FHR0xOeHAxaGktOGxJa2J4QlIxRjAtb2lBcE80ank2MUE?oc=5",
+      "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=40125",
+      "publisher_url": "https://www.koreahealthlog.com/news/articleView.html?idxno=40125",
+      "source": "코리아헬스로그",
+      "domain": "koreahealthlog.com",
+      "published_at": "2023-01-02T08:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:10:09.236069+00:00"
+    },
+    {
       "id": "41f950d63af294b6",
       "category": "disease",
       "title": "(5) 생활습관이 약이 되게 하라 - 법률신문",
@@ -2721,6 +2691,21 @@
       "domain": "lawtimes.co.kr",
       "published_at": "2022-12-05T08:00:00+00:00",
       "content_fetched_at": "2026-12-08T13:29:28.154553+00:00"
+    },
+    {
+      "id": "ccb5fc1a23d9607b",
+      "category": "medical",
+      "title": "부인암 치료 국내 최다, 세계 최고… ‘연구’로 경쟁력 키운다 - 헬스조선",
+      "summary": "부인암 치료 국내 최다, 세계 최고… ‘연구’로 경쟁력 키운다 헬스조선",
+      "content": "국내 부인암(자궁경부암·자궁내막암·난소암) 환자 수는 갈수록 늘고 있습니다. 2010년에 비해 2019년도 환자 수가 38% 늘었습니다. 결혼과 출산 연령이 높아지는 탓으로 분석됩니다. 이러한 가운데, ‘The First, The Best’라는 슬로건을 내걸고 부인암을 치료하는 곳이 있습니다. 부인암 치료의 ‘새로운 역사’를 쓰고 있다고 자부하는 삼성서울병원 암병원 부인암센터를 소개합니다.\n- 삼성서울병원 부인암센터 로봇수술실\n“국내 최다, 세계 최고”\n삼성서울병원 부인암센터는 암에 특화된 치료만을 제공합니다. 자궁근종, 자궁내막증과 같은 양성질환도 치료하는 다른 암센터와 달리, 삼성서울병원 부인암센터는 암만을 치료한다는 차별점이 있습니다. 자궁내막암, 자궁경부암, 난소암에 특화되다 보니 많은 부인암 환자들이 삼성서울병원을 찾아옵니다. 국가암정보센터가 발표한 자료에 따르면, 우리나라 난소암 환자 100명 중 12명은 삼성서울병원 암병원 부인암센터에서 치료받은 것으로 나타났습니다. 국내 난소암 환자의 20%가 삼성서울병원 부인암센터에서 수술을 받으며, 수술 건수도 국내 최다를 기록하고 있습니다. 연간 900명 이상의 부인암 환자가 새롭게 등록하며 매년 700건 이상의 부인암 수술이 진행됩니다. 많은 치료 경험을 쌓다 보니, 삼성서울병원 부인암센터의 5년 생존율은 66.2%로 국내 평균(64%) 그리고 미국 평균(47.6%)보다도 크게 앞서고 있습니다.\n삼성서울병원 부인암센터는 2021년 아시아 최초로 ‘진행성 난소암 수술 전문기관’ 인증을 취득하기도 했습니다. 향후 5년간 유지되는 ‘진행성 난소암 수술 전문기관’ 선정은, 유럽부인종양학회가 진행하는 수술 성적, 의료진, 진료 체계 등에 대한 평가를 통과한 우수 기관을 인증하는 제도입니다.\n최고의 의료진과 기술로 생존율 높여\n삼성서울병원 부인암센터가 높은 암 치료 성적을 낼 수 있는 이유는 최고의 교수진과 최첨단 치료기술에 있습니다. 부인암센터는 다섯 명의 교수진으로 이루어져 있는데요. 임상 시험, 무흉터 수술, 고난도복강경 수술, 기초 연구 등으로 각 분야별로 특화된 교수들이 모여 있습니다. 같은 일을 하되, 세부적으로 특화된 치료법을 통해 다양성이 보장됩니다. 부인암센터 내 다학제 진료 체계도 큰 역할을 하고 있습니다. 산부인과·방사선종양학과·병리과·영상의학과·혈액종양내과·핵의학과·외과 전문의와 부인종양 전문 간호사들이 환자를 위해 모였습니다. 최적의 치료 방법을 논의하는 다학제 진료가 매주 시행됩니다. 치료하기 어렵거나 다른 병원에서 치료가 잘 안됐던 환자들에게도 적절한 치료 방법을 찾아 적용해 생존율을 높이는 데 힘을 쓰고 있습니다.\n흉터와 통증 최소화한 로봇 수술\n부인암은 치료가 까다로워서 고도의 기술이 필요합니다. 초기에 발견이 많이 되고 예후가 좋은 자궁내막암의 경우, 로봇 수술이 많이 진행됩니다. 수술 부위의 신경이나 괄약근 등의 손상을 최소화하며 암 병변을 정확하게 제거하는데요. 로봇 수술의 경우, 싱글포트와 무흉터 수술로 알려진 브이-노츠(vNOTES)가 많이 시행되고 있습",
+      "content_status": "success",
+      "google_news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BRzh1WVpDcHMtckZsNWp1clhrSHNNN250dUZMUnFFaDFCMjlaVFM4d095UVJPalpKamZNU1plYzc4QTVGSXN1dHdGaUh3N1JpT1BHa0JVTGZhdEcyWWQ0azVyRjVDNjlMbTNueGh3?oc=5",
+      "url": "https://health.chosun.com/amirang/amirang_view.jsp?mn_idx=151",
+      "publisher_url": "https://health.chosun.com/amirang/amirang_view.jsp?mn_idx=151",
+      "source": "헬스조선",
+      "domain": "health.chosun.com",
+      "published_at": "2022-08-16T07:00:00+00:00",
+      "content_fetched_at": "2026-12-08T19:10:10.973840+00:00"
     },
     {
       "id": "90f3dccd2aed039b",
@@ -2832,15 +2817,15 @@
       "category": "disease",
       "title": "사이언스타임즈/사용자메뉴/과학기술/생명과학·의학 - 사이언스타임즈",
       "summary": "사이언스타임즈/사용자메뉴/과학기술/생명과학·의학 사이언스타임즈",
-      "content": "",
-      "content_status": "not_attempted",
+      "content": "심장병과 뇌졸중, 당뇨병 등 심혈관대사질환은 현대인의 주요 사망 원인으로 꼽힌다.\n미국인의 사망률 1위는 심장병이며 2위가 암, 3위가 뇌혈관질환이다. 내분비대사질환인 당뇨병은 7위에 올라 있다. 우리나라는 2013년 통계청 자료에 따르면 뇌혈관질환 사망률(10만명 당 50.3명)과 심장질환(50.2명) 사망률이 암(10만명당 149명)에 이어 각각 2,3위에 올라있다. 당뇨병에 의한 사망률은 21명으로 위암(18.2명)보다 많고, 간암(22.6명)보다 약간 적다. 당뇨병이 있으면 심장병 사망률이 더욱 높아지는 것으로 알려져 있다.\n세가지 질환 모두 혈관 문제와 깊은 관련이 있으며, 이 질환이 복합돼 있으면 기대수명이 그만큼 낮아진다.\n당뇨 있으면 심장병과 뇌졸중 주의 필요\n최근 영국의 일반인 120만명과 사망자 13만5000명 이상의 자료를 분석한 결과 당뇨병, 뇌졸중, 심근경색 병력과 연관된 사망률은 각각 비슷하고, 환자가 앓는 이들 질병 수가 많아짐에 따라 사망률이 크게 높아진다는 연구 결과가 소개됐다[미국의학협회지(JAMA), 7월7일].\n영국 케임브리지대 존 대니쉬(John Danesh) 교수팀은 심혈관대사질환의 복합 이완율과 연관된 기대수명 감소에 대해 빅데이터를 분석한 조사 연구를 진행했다. 연령과 성(性)을 보정한 사망률과 위험율(HR)은 ‘새로운 위험요소에 대한 공동연구(the Emerging Risk Factors Collaboration, ERFC )’에서 뽑은 개인별 자료를 활용해 계산했다(참고로 ERFC는 91개 집단 68만9300명을 대상으로 1960년~2007년 사이에 기초조사를 진행했고, 2013년 4월 기준으로 조사 대상자 가운데 12만8843명이 사망했다).\n이번 조사 연구를 요약하면 다음과 같다.\n● 당뇨병과 뇌졸중, 심장마비 병력이 없는 사람들과 비교해서 세 가지 중 한가지 질환을 가진 사람은 2배, 두 가지 질환을 가진 사람은 4배, 세 가지 질환을 모두 가진 사람은 사망률이 8배나 높은 것으로 나타났다. 논문 저자는 “이번 연구 결과는 이미 당뇨병을 가진 사람들은 심혈관대사질환을 예방해야 하고, 반대로 심혈관대사질환을 가진 사람들은 당뇨병을 피하는 것이 중요하다는 것을 강조하고 있다”고 말했다.\n● 이번 연구를 보면 심혈관대사질환의 복합 이환율과 연관된 기대수명의 감소치는 평생 흡연(수명 10년 감소)이나 면역결핍증 바이러스 감염(수명 11년 감소)와 같은 주요 공중보건 문제에 따른 수명 감소와 같은 정도임을 보여준다. 예를 들면 60세 나이에 위 두 가지 질환의 병력이 있다면 수명이 12년 줄어들고, 세 가지 질환이 있으면 15년 줄어들 것으로 추정된다. 또한 40세 정도의 젊은 나이에 세 가지 병이 복합된 사람은 수명이 23년이나 줄어드는 것으로 나타났다.\n남성은 심혈관질환, 여성은 당뇨병에 더 취약\n● 심혈관대사질환 복합 이환률과 사망률 사이의 연관성에서 성별 차이를 보정한 결과도 주목된다. 기본적인 심혈관 질환(뇌졸중이나 심장마비 병력 등)과 생존율 감소와의 상관관계는 여성에서보다 남성에서 ",
+      "content_status": "success",
       "google_news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcXVBSmtiM2xJNHFQME5xd1FuWjZhbno0b1lneGtsNVlaZjRPc3h3Y18zc2tLOWJkNzJ3ZUdFZEhLWkp3WFg0c0hwVVN5Y2FRSnc?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcXVBSmtiM2xJNHFQME5xd1FuWjZhbno0b1lneGtsNVlaZjRPc3h3Y18zc2tLOWJkNzJ3ZUdFZEhLWkp3WFg0c0hwVVN5Y2FRSnc?oc=5",
-      "publisher_url": "",
+      "url": "https://www.sciencetimes.co.kr/?p=138341",
+      "publisher_url": "https://www.sciencetimes.co.kr/?p=138341",
       "source": "사이언스타임즈",
-      "domain": "news.google.com",
+      "domain": "sciencetimes.co.kr",
       "published_at": "2015-07-13T07:00:00+00:00",
-      "content_fetched_at": ""
+      "content_fetched_at": "2026-12-08T19:10:13.729754+00:00"
     }
   ],
   "notice": ""
